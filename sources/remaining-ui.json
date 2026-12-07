@@ -1,0 +1,1136 @@
+{
+  "bubbles": {
+    "system/submenu/img/insect_bal": [
+      "Отпустить",
+      "Садок",
+      "Данные",
+      "Коллекция",
+      "След.\nнасекомое",
+      "След.\nстраница",
+      "Пред.\nстраница",
+      "Пред.\nнасекомое",
+      "Осушитель",
+      "Шприц",
+      "Лупа",
+      "Добавить\nячейку",
+      "Стереть\nячейку",
+      "Выбросить",
+      "Добавить\nряд",
+      "Пенал",
+      "Закрепить"
+    ],
+    "system/wrestling/img/bal": [
+      "Отпустить",
+      "Обмен",
+      "Садок",
+      "Результаты",
+      "Ранги",
+      "Выбрать\nбойца",
+      "Начать\nбой"
+    ]
+  },
+  "fishing_tackle": [
+    "Сабики",
+    "Поплавок",
+    "Донная",
+    "Дальний заброс",
+    "Нахлыст"
+  ],
+  "bottle_caps": [
+    "Архелон",
+    "Аллозавр",
+    "Анкилозавр",
+    "Аммонит",
+    "Игуанодон",
+    "Ихтиозавр",
+    "Эласмозавр",
+    "Овираптор",
+    "Кентрозавр",
+    "Археоптерикс",
+    "Шантунгозавр",
+    "Стегозавр",
+    "Спинозавр",
+    "Тираннозавр",
+    "Дейноних",
+    "Диплодок",
+    "Трицератопс",
+    "Нодозавр",
+    "Гипсилофодон",
+    "Птеранодон",
+    "Брахиозавр",
+    "Протоцератопс",
+    "Минми",
+    "Реликтовая стрекоза",
+    "Мегалозавр"
+  ],
+  "victory": "Победа:",
+  "regions": [
+    {
+      "resource": "system/submenu/img/insect_datalist.tm2",
+      "rect": [
+        390,
+        207,
+        445,
+        238
+      ],
+      "text": "Король",
+      "background": [
+        143,
+        105,
+        70,
+        255
+      ],
+      "size": 15,
+      "stroke": 1
+    },
+    {
+      "resource": "system/submenu/img/insect_datalist.tm2",
+      "rect": [
+        451,
+        202,
+        491,
+        235
+      ],
+      "text": "Цена",
+      "background": [
+        143,
+        105,
+        70,
+        255
+      ],
+      "size": 14,
+      "stroke": 1
+    },
+    {
+      "resource": "system/submenu/img/insect_datalist.tm2",
+      "rect": [
+        514,
+        395,
+        552,
+        426
+      ],
+      "text": "Вид",
+      "background": [
+        143,
+        105,
+        70,
+        255
+      ],
+      "size": 15,
+      "stroke": 1
+    },
+    {
+      "resource": "system/submenu/img/insect_datalist.tm2",
+      "rect": [
+        322,
+        477,
+        382,
+        505
+      ],
+      "text": "Дата",
+      "background": [
+        143,
+        105,
+        70,
+        255
+      ],
+      "size": 16,
+      "stroke": 1
+    },
+    {
+      "resource": "system/submenu/img/insect_datalist.tm2",
+      "rect": [
+        392,
+        465,
+        441,
+        490
+      ],
+      "text": "Размер",
+      "background": [
+        143,
+        105,
+        70,
+        255
+      ],
+      "size": 14,
+      "stroke": 1
+    },
+    {
+      "resource": "system/submenu/img/insect_datalist.tm2",
+      "rect": [
+        458,
+        455,
+        551,
+        490
+      ],
+      "text": "Сброс",
+      "background": [
+        143,
+        105,
+        70,
+        255
+      ],
+      "size": 18,
+      "stroke": 1
+    },
+    {
+      "resource": "system/submenu/img/insect_datalist.tm2",
+      "rect": [
+        258,
+        493,
+        282,
+        512
+      ],
+      "text": "вкл",
+      "background": "transparent",
+      "size": 12
+    },
+    {
+      "resource": "system/submenu/img/insect_datalist.tm2",
+      "rect": [
+        289,
+        493,
+        317,
+        512
+      ],
+      "text": "выкл",
+      "background": "transparent",
+      "size": 12
+    },
+    {
+      "resource": "system/submenu/img/insect_micon.tm2",
+      "rect": [
+        0,
+        176,
+        32,
+        198
+      ],
+      "text": "Ур.",
+      "background": "transparent",
+      "size": 20
+    },
+    {
+      "resource": "system/submenu/img/insect_micon.tm2",
+      "rect": [
+        0,
+        198,
+        26,
+        220
+      ],
+      "text": "мм",
+      "background": "transparent",
+      "size": 18
+    },
+    {
+      "resource": "system/submenu/img/insect_micon.tm2",
+      "rect": [
+        0,
+        220,
+        96,
+        238
+      ],
+      "text": "Тронуть",
+      "background": "transparent",
+      "size": 18
+    },
+    {
+      "resource": "system/submenu/img/insect_micon.tm2",
+      "rect": [
+        0,
+        238,
+        24,
+        254
+      ],
+      "text": "×",
+      "background": "transparent",
+      "size": 16
+    },
+    {
+      "resource": "system/submenu/img/fish_waku.tm2",
+      "rect": [
+        63,
+        104,
+        106,
+        128
+      ],
+      "text": "Макс:",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 17,
+      "color": "black"
+    },
+    {
+      "resource": "system/submenu/img/fish_waku.tm2",
+      "rect": [
+        152,
+        104,
+        183,
+        126
+      ],
+      "text": "мм",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 17,
+      "color": "black"
+    },
+    {
+      "resource": "system/submenu/img/fish_waku.tm2",
+      "rect": [
+        190,
+        104,
+        220,
+        126
+      ],
+      "text": "от",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 17,
+      "color": "black"
+    },
+    {
+      "resource": "system/submenu/img/fish_waku.tm2",
+      "rect": [
+        62,
+        129,
+        125,
+        154
+      ],
+      "text": "Всего:",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 17,
+      "color": "black"
+    },
+    {
+      "resource": "system/submenu/img/fish_waku.tm2",
+      "rect": [
+        165,
+        129,
+        246,
+        154
+      ],
+      "text": "Среднее:",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 17,
+      "color": "black"
+    },
+    {
+      "resource": "system/submenu/img/fish_waku.tm2",
+      "rect": [
+        280,
+        129,
+        313,
+        154
+      ],
+      "text": "мм",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 17,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/memo.tm2",
+      "rect": [
+        202,
+        27,
+        245,
+        59
+      ],
+      "text": "×",
+      "erase": "wood",
+      "size": 24,
+      "stroke": 1
+    },
+    {
+      "resource": "system/wrestling/img/memo.tm2",
+      "rect": [
+        16,
+        70,
+        147,
+        94
+      ],
+      "text": "Победы по видам",
+      "erase": "wood",
+      "size": 15
+    },
+    {
+      "resource": "system/wrestling/img/memo.tm2",
+      "rect": [
+        152,
+        70,
+        333,
+        94
+      ],
+      "text": "Последние 15 боёв",
+      "erase": "wood",
+      "size": 16
+    },
+    {
+      "resource": "system/wrestling/img/item.tm2",
+      "rect": [
+        230,
+        269,
+        350,
+        329
+      ],
+      "text": "Слабый",
+      "erase": "light",
+      "size": 30
+    },
+    {
+      "resource": "system/wrestling/img/item.tm2",
+      "rect": [
+        228,
+        372,
+        353,
+        444
+      ],
+      "text": "Сильный",
+      "erase": "light",
+      "size": 29
+    },
+    {
+      "resource": "system/wrestling/img/item.tm2",
+      "rect": [
+        228,
+        483,
+        353,
+        555
+      ],
+      "text": "КОРОЛЬ",
+      "erase": "light",
+      "size": 28
+    },
+    {
+      "resource": "system/wrestling/img/item.tm2",
+      "rect": [
+        104,
+        280,
+        180,
+        340
+      ],
+      "text": "ЗАМЕТКИ",
+      "background": [
+        25,
+        103,
+        135,
+        255
+      ],
+      "size": 16,
+      "erase": "light"
+    },
+    {
+      "resource": "system/wrestling/img/item.tm2",
+      "rect": [
+        54,
+        48,
+        190,
+        182
+      ],
+      "text": "ОБМЕН\nЖУКАМИ",
+      "background": [
+        157,
+        119,
+        80,
+        255
+      ],
+      "size": 25,
+      "color": [
+        143,
+        63,
+        41,
+        255
+      ],
+      "erase": "red"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        191,
+        45,
+        225,
+        72
+      ],
+      "text": "мм",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 19,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        574,
+        45,
+        608,
+        72
+      ],
+      "text": "мм",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 19,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        191,
+        254,
+        225,
+        280
+      ],
+      "text": "мм",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 19,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        38,
+        150,
+        213,
+        179
+      ],
+      "text": "Этот жук стоит",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 20,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        421,
+        152,
+        596,
+        181
+      ],
+      "text": "Этот жук стоит",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 20,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        38,
+        359,
+        213,
+        389
+      ],
+      "text": "Этот жук стоит",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 20,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        342,
+        150,
+        366,
+        180
+      ],
+      "text": "шт.",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 17,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        728,
+        152,
+        752,
+        182
+      ],
+      "text": "шт.",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 17,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        342,
+        359,
+        366,
+        389
+      ],
+      "text": "шт.",
+      "background": [
+        165,
+        165,
+        165,
+        255
+      ],
+      "size": 17,
+      "color": "black"
+    },
+    {
+      "resource": "system/wrestling/img/ins_change.tm2",
+      "rect": [
+        181,
+        410,
+        256,
+        446
+      ],
+      "text": "СИЛЫ",
+      "background": [
+        116,
+        100,
+        70,
+        255
+      ],
+      "size": 23,
+      "color": [
+        190,
+        178,
+        145,
+        255
+      ]
+    },
+    {
+      "resource": "fish/img/fish_on_mem.bin",
+      "offset": 160,
+      "rect": [
+        0,
+        18,
+        24,
+        36
+      ],
+      "text": "мм",
+      "background": "transparent",
+      "size": 16
+    },
+    {
+      "resource": "fish/img/fish_on_mem.bin",
+      "offset": 160,
+      "rect": [
+        0,
+        35,
+        384,
+        62
+      ],
+      "text": "*Одной наживки хватает на весь день",
+      "text_rect": [
+        2,
+        46,
+        370,
+        60
+      ],
+      "background": "transparent",
+      "size": 16
+    },
+    {
+      "resource": "system/bumper.tm2",
+      "offset": 0,
+      "rect": [
+        0,
+        0,
+        576,
+        108
+      ],
+      "text": "На карте памяти недостаточно места.\nДля сохранения нужно не менее 92 КБ.\nВсё равно продолжить?",
+      "size": 22,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper.tm2",
+      "offset": 0,
+      "rect": [
+        201,
+        113,
+        254,
+        144
+      ],
+      "text": "Да",
+      "size": 23,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper.tm2",
+      "offset": 0,
+      "rect": [
+        330,
+        113,
+        383,
+        144
+      ],
+      "text": "Нет",
+      "size": 23,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper.tm2",
+      "offset": 0,
+      "rect": [
+        0,
+        144,
+        512,
+        252
+      ],
+      "text": "Карта памяти не найдена.\nДля сохранения нужно не менее 92 КБ.\nПродолжить без карты памяти?",
+      "size": 22,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper.tm2",
+      "offset": 0,
+      "rect": [
+        165,
+        257,
+        218,
+        288
+      ],
+      "text": "Да",
+      "size": 23,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper.tm2",
+      "offset": 0,
+      "rect": [
+        294,
+        257,
+        347,
+        288
+      ],
+      "text": "Нет",
+      "size": 23,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper2.tm2",
+      "offset": 66176,
+      "rect": [
+        0,
+        0,
+        512,
+        108
+      ],
+      "text": "Карта памяти не найдена.\nДля сохранения нужно не менее 92 КБ.\nПродолжить без карты памяти?",
+      "size": 22,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper2.tm2",
+      "offset": 66176,
+      "rect": [
+        165,
+        113,
+        218,
+        144
+      ],
+      "text": "Да",
+      "size": 23,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper2.tm2",
+      "offset": 66176,
+      "rect": [
+        294,
+        113,
+        347,
+        144
+      ],
+      "text": "Нет",
+      "size": 23,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper2.tm2",
+      "offset": 131840,
+      "rect": [
+        0,
+        0,
+        576,
+        108
+      ],
+      "text": "На карте памяти недостаточно места.\nДля сохранения нужно не менее 92 КБ.\nВсё равно продолжить?",
+      "size": 22,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper2.tm2",
+      "offset": 131840,
+      "rect": [
+        201,
+        113,
+        254,
+        144
+      ],
+      "text": "Да",
+      "size": 23,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/bumper2.tm2",
+      "offset": 131840,
+      "rect": [
+        330,
+        113,
+        383,
+        144
+      ],
+      "text": "Нет",
+      "size": 23,
+      "background": "transparent"
+    },
+    {
+      "resource": "system/submenu/img/item_img.tm2",
+      "rect": [
+        24,
+        9,
+        126,
+        62
+      ],
+      "text": "Карточка\nутренней\nзарядки",
+      "background": [
+        184,
+        183,
+        171,
+        255
+      ],
+      "size": 13,
+      "color": [
+        37,
+        132,
+        154,
+        255
+      ]
+    },
+    {
+      "resource": "system/submenu/img/item_img.tm2",
+      "rect": [
+        16,
+        238,
+        188,
+        255
+      ],
+      "text": "Лето в движении!",
+      "background": [
+        184,
+        183,
+        171,
+        255
+      ],
+      "size": 12,
+      "color": [
+        37,
+        132,
+        154,
+        255
+      ]
+    },
+    {
+      "resource": "system/wrestling/img/st_bal.tm2",
+      "rect": [
+        0,
+        832,
+        80,
+        904
+      ],
+      "text_rect": [
+        15,
+        846,
+        65,
+        882
+      ],
+      "text": "Новый\nприём!",
+      "size": 16,
+      "font": "arialnb.ttf",
+      "erase": "badge"
+    },
+    {
+      "resource": "system/wrestling/img/st_bal.tm2",
+      "rect": [
+        0,
+        904,
+        64,
+        952
+      ],
+      "text_rect": [
+        4,
+        926,
+        59,
+        946
+      ],
+      "text": "Макс!",
+      "size": 17,
+      "font": "arialn.ttf",
+      "erase": "badge"
+    },
+    {
+      "id": "optional-weekday-0",
+      "resource": "hiyou.tm2",
+      "rect": [
+        0,
+        0,
+        17,
+        16
+      ],
+      "text_rect": [
+        1,
+        1,
+        16,
+        15
+      ],
+      "text": "Вс",
+      "size": 15,
+      "background": [
+        207,
+        207,
+        207,
+        255
+      ],
+      "color": "black"
+    },
+    {
+      "id": "optional-weekday-1",
+      "resource": "hiyou.tm2",
+      "rect": [
+        18,
+        0,
+        35,
+        16
+      ],
+      "text_rect": [
+        19,
+        1,
+        34,
+        15
+      ],
+      "text": "Пн",
+      "size": 15,
+      "background": [
+        207,
+        207,
+        207,
+        255
+      ],
+      "color": "black"
+    },
+    {
+      "id": "optional-weekday-2",
+      "resource": "hiyou.tm2",
+      "rect": [
+        36,
+        0,
+        53,
+        16
+      ],
+      "text_rect": [
+        37,
+        1,
+        52,
+        15
+      ],
+      "text": "Вт",
+      "size": 15,
+      "background": [
+        207,
+        207,
+        207,
+        255
+      ],
+      "color": "black"
+    },
+    {
+      "id": "optional-weekday-3",
+      "resource": "hiyou.tm2",
+      "rect": [
+        54,
+        0,
+        71,
+        16
+      ],
+      "text_rect": [
+        55,
+        1,
+        70,
+        15
+      ],
+      "text": "Ср",
+      "size": 15,
+      "background": [
+        207,
+        207,
+        207,
+        255
+      ],
+      "color": "black"
+    },
+    {
+      "id": "optional-weekday-4",
+      "resource": "hiyou.tm2",
+      "rect": [
+        72,
+        0,
+        89,
+        16
+      ],
+      "text_rect": [
+        73,
+        1,
+        88,
+        15
+      ],
+      "text": "Чт",
+      "size": 15,
+      "background": [
+        207,
+        207,
+        207,
+        255
+      ],
+      "color": "black"
+    },
+    {
+      "id": "optional-weekday-5",
+      "resource": "hiyou.tm2",
+      "rect": [
+        90,
+        0,
+        107,
+        16
+      ],
+      "text_rect": [
+        91,
+        1,
+        106,
+        15
+      ],
+      "text": "Пт",
+      "size": 15,
+      "background": [
+        207,
+        207,
+        207,
+        255
+      ],
+      "color": "black"
+    },
+    {
+      "id": "optional-weekday-6",
+      "resource": "hiyou.tm2",
+      "rect": [
+        108,
+        0,
+        125,
+        16
+      ],
+      "text_rect": [
+        109,
+        1,
+        124,
+        15
+      ],
+      "text": "Сб",
+      "size": 15,
+      "background": [
+        207,
+        207,
+        207,
+        255
+      ],
+      "color": "black"
+    },
+    {
+      "id": "optional-hdd",
+      "resource": "system/title.tms",
+      "offset": 1602304,
+      "rect": [
+        4,
+        1,
+        158,
+        40
+      ],
+      "text_rect": [
+        6,
+        3,
+        156,
+        38
+      ],
+      "text": "Жёсткий диск",
+      "size": 29,
+      "font": "arialnb.ttf",
+      "stroke": 2,
+      "stroke_color": [
+        229,
+        229,
+        230
+      ],
+      "color": [
+        29,
+        66,
+        115
+      ],
+      "background": "transparent"
+    }
+  ]
+}

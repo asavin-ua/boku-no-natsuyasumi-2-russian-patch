@@ -1,0 +1,160 @@
+{
+  "format": 1,
+  "source": {
+    "bytes": 3185213440,
+    "sha256": "86fafc71f4ec9b520996db40b0b5e1e70c9b37e5d15f1a79aa8491113d89191e"
+  },
+  "baseline": {
+    "version": "Hilltop v1.2",
+    "bytes": 3576135680,
+    "sha256": "12a906c0eb77af89bf64729a6d1241a1f9481973d1d85744a0d54e364de095c2"
+  },
+  "delta": {
+    "bytes": 1424480061,
+    "sha256": "e012d1c45e82ee8b77f0d5f51f7f117dc2d71aa4a6960c7625b8c8865775855c",
+    "parts": [
+      {
+        "path": "resources/baseline/part-000.bin",
+        "bytes": 67108864,
+        "sha256": "90c88e1aae2f9db60435aad1a46ec1c69de2dfe777cd2cb12eaf7f48e8ba8088"
+      },
+      {
+        "path": "resources/baseline/part-001.bin",
+        "bytes": 67108864,
+        "sha256": "02a10b15d1264f9f5352fedd7e102182b325f25102ea860e620c6d66f56e7945"
+      },
+      {
+        "path": "resources/baseline/part-002.bin",
+        "bytes": 67108864,
+        "sha256": "99f0fb0641260ad1e7a657f8ecd427b96381fca9783abd6432cc5a439f1ad4f7"
+      },
+      {
+        "path": "resources/baseline/part-003.bin",
+        "bytes": 67108864,
+        "sha256": "13693a71d6ff29d170de7c4f9eb99b1dca18b3ac3afdd23f9d8a1f5f4b3a8c48"
+      },
+      {
+        "path": "resources/baseline/part-004.bin",
+        "bytes": 67108864,
+        "sha256": "367f4ec257be97f33546544859a0c43b1252ba286a36b84b51abead6e446dc56"
+      },
+      {
+        "path": "resources/baseline/part-005.bin",
+        "bytes": 67108864,
+        "sha256": "18a50049cc94bedf99f055198e1c3903484e179b71cc50af7d5bbbb995b4f630"
+      },
+      {
+        "path": "resources/baseline/part-006.bin",
+        "bytes": 67108864,
+        "sha256": "73691415d306e908434c3a115cae442132d63f29c41039766ff24ce0461cd7d9"
+      },
+      {
+        "path": "resources/baseline/part-007.bin",
+        "bytes": 67108864,
+        "sha256": "2f88a330107378ef952ecf32f1480360a39f968a70b7ff972f52f164a27a573b"
+      },
+      {
+        "path": "resources/baseline/part-008.bin",
+        "bytes": 67108864,
+        "sha256": "9daab19f72b93c98eb3f54562f1a022ecd2089b36825ebcf72aac1341d4aedbb"
+      },
+      {
+        "path": "resources/baseline/part-009.bin",
+        "bytes": 67108864,
+        "sha256": "06dcfa041331e182048933b620fc5e0376560bbabcb9a1871a7219998d0bb6bb"
+      },
+      {
+        "path": "resources/baseline/part-010.bin",
+        "bytes": 67108864,
+        "sha256": "94844b78ec6577b92c05bcfa67c613b7c2e67c659ccaa71cd7db296df9b9e31b"
+      },
+      {
+        "path": "resources/baseline/part-011.bin",
+        "bytes": 67108864,
+        "sha256": "30a7895da64628503adc0b970840cad32ad9b63bb50a232da1b9767827d23f02"
+      },
+      {
+        "path": "resources/baseline/part-012.bin",
+        "bytes": 67108864,
+        "sha256": "f231650248642d020a357d7f0bcf56732f64d9cd3b1c34d5f6f9ce3089c2c3fa"
+      },
+      {
+        "path": "resources/baseline/part-013.bin",
+        "bytes": 67108864,
+        "sha256": "0cbd9491924509f8a0bf44720c25ca8bdf3d45edbfdbba6cc8aadde8a2dbca5d"
+      },
+      {
+        "path": "resources/baseline/part-014.bin",
+        "bytes": 67108864,
+        "sha256": "479aa7270dcc80bf38989cf62e321a40b46a8acd449ea9d0d82fbf033374bcfc"
+      },
+      {
+        "path": "resources/baseline/part-015.bin",
+        "bytes": 67108864,
+        "sha256": "5f337c950c36563d9a0dc4aa978ef0634e0980bf1b16f9610d525bdeb132e817"
+      },
+      {
+        "path": "resources/baseline/part-016.bin",
+        "bytes": 67108864,
+        "sha256": "599da1a9cb842d8f28532dcc99b0f8185ef2f8839508fcbb87e095d5f29bb62d"
+      },
+      {
+        "path": "resources/baseline/part-017.bin",
+        "bytes": 67108864,
+        "sha256": "56deb7823ae4f840bd5ce845159e8043203331840f47187f081e0116a5287ca1"
+      },
+      {
+        "path": "resources/baseline/part-018.bin",
+        "bytes": 67108864,
+        "sha256": "ff201a4581af11fce1f938f64b404c044c035f5f8269eda6fe1e7215683ee65d"
+      },
+      {
+        "path": "resources/baseline/part-019.bin",
+        "bytes": 67108864,
+        "sha256": "087d48fb9fa7963ad9765d6ca957220075887cad44f1f921d6a06658e61dd50d"
+      },
+      {
+        "path": "resources/baseline/part-020.bin",
+        "bytes": 67108864,
+        "sha256": "3483b262c074377640bf9c9355a48a2968073afb232104771eea4b1b715555a2"
+      },
+      {
+        "path": "resources/baseline/part-021.bin",
+        "bytes": 15193917,
+        "sha256": "c4fb79f8df277c064e9d58727e67a6303eb5467573cf527503e9d9cc2ee8d89b"
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "path": "reference/text-catalog.json",
+      "bytes": 3700105,
+      "sha256": "9052968c9eba8b3915fa9dd2d081b1a2158c060107cba37430b74a4f2ff0ad9b"
+    },
+    {
+      "path": "reference/fonts/font-inject.txt",
+      "bytes": 4923,
+      "sha256": "1b7ebd71304dcefd84c0ac2b7eeb130e8e95d405c01781b05373a342a2b39a03"
+    },
+    {
+      "path": "reference/fonts/font-inject-menus.txt",
+      "bytes": 4918,
+      "sha256": "0d43ad3efd351be2748d0e37251ce3c7cf67ebb9e52a3931322dc399992dcc06"
+    },
+    {
+      "path": "reference/fonts/font-inject-simon.txt",
+      "bytes": 4919,
+      "sha256": "5c2e1a572eec778d9d265f8e3bbf088c0b7428d1b466df74c604cadbdf3c42ad"
+    },
+    {
+      "path": "resources/templates/bk_font.tms",
+      "bytes": 426880,
+      "sha256": "04d8096f79fb2a0e45b57408565c14ac45e7961b1e56f2c94bd12c4ad4889385"
+    },
+    {
+      "path": "resources/templates/font-widths.bin",
+      "bytes": 1058,
+      "sha256": "415904963af434dcafc67160c346e92f955494ac67fde0e6b9d691ecff5963fa"
+    }
+  ]
+}

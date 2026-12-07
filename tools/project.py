@@ -1,0 +1,91 @@
+"""Project status, resource audit and Russian ISO installation from a Japanese original."""
+from pathlib import Path
+import argparse
+import hashlib
+import json
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('command', choices=['status', 'audit', 'build'])
+    parser.add_argument('--input', type=Path, help='Clean Japanese ISO; optional for audit, required for build')
+    parser.add_argument('--output', type=Path, help='New Russian ISO (default: project root); existing files are never overwritten')
+    args = parser.parse_args()
+    project = json.loads((ROOT / 'project.json').read_text(encoding='utf-8'))
+    if args.command == 'build':
+        if not args.input:
+            parser.error('build requires --input with a clean Japanese ISO')
+        from build import main as build
+        output = args.output or ROOT / (args.input.stem + '.ru.iso')
+        build(args.input, output)
+        return
+    if args.command == 'status':
+        print(json.dumps({k: project[k] for k in ['name', 'version', 'status', 'progress', 'verification']}, ensure_ascii=True, indent=2))
+        return
+    from prepare import read_catalog
+    from localize import apply_translations
+    from game_text import resource_location
+    from cyrillic import CYRILLIC
+    catalog, stats = read_catalog()
+    apply_translations(catalog)
+    translated = [e for e in catalog if e['ru']]
+    positions = {resolved for e in translated for occurrence in e['occurrences']
+                 if (resolved := resource_location(occurrence)) is not None}
+    actual = dict(unique_pairs=len(catalog), total_occurrences=stats['occurrences'],
+                  translated_unique=len(translated), inserted_occurrences=len(positions))
+    if actual != project['progress']:
+        raise ValueError('Update project.json and README: translation progress changed: ' + repr(actual))
+    from text_coverage import audit_coverage
+    coverage = audit_coverage(catalog)
+    if coverage != project['catalog_coverage']:
+        raise ValueError('Update project.json coverage: ' + repr(coverage))
+    import re
+    supported = set(CYRILLIC + '«»№–…—\n')
+    for name in ['font-inject.txt', 'font-inject-menus.txt', 'font-inject-simon.txt']:
+        supported.update((ROOT / 'reference/fonts' / name).read_text(encoding='utf-8'))
+    for entry in translated:
+        text = re.sub(r'\{(?:WAIT=[^}]+|BREAK|STOP)\}', '', entry['ru'])
+        if set(text) - supported:
+            raise ValueError('Unsupported characters for ' + entry['id'])
+    for value in project['paths'].values():
+        path = (ROOT / value).resolve()
+        if not path.is_relative_to(ROOT):
+            raise ValueError('Project path escapes root: ' + value)
+    from baseline import audit_resources
+    from intro_video import load_subtitles
+    from saveload import load_source
+    save_source = load_source()
+    from native_ui import load_source as load_native_ui
+    native_source = load_native_ui()
+    from fortunes import load_source as load_fortunes
+    fortune_source = load_fortunes()
+    if (project['fortunes']['unique_cards'] != len(fortune_source['cards'])
+            or project['fortunes']['card_copies'] != len(fortune_source['cards'])*len(fortune_source['maps'])):
+        raise ValueError('Update project.json and README: fortune card progress changed')
+    if project['native_ui']['translated_labels'] != sum(len(m['choices']) for m in native_source['menus']):
+        raise ValueError('Update project.json and README: native menu progress changed')
+    if (project['saveload']['translated_messages'] != len(save_source['messages'])
+            or project['saveload']['translated_labels'] != len(save_source['labels'])
+            or project['saveload']['max_header_chars'] != save_source['label_max_chars']):
+        raise ValueError('Update project.json and README: save/load progress changed')
+    subtitles = load_subtitles()
+    if project['video']['translated_cues'] != len(subtitles['cues']) or project['video']['english_credits_from_frame'] != subtitles['credits_start_frame']:
+        raise ValueError('Update project.json and README: movie subtitle progress changed')
+    if project['video']['translated_date_cards'] != 1 or project['video']['date_card_text'] != subtitles['date_card']['text']:
+        raise ValueError('Update project.json and README: opening date card changed')
+    manifest = audit_resources()
+    if manifest['source'] != project['original'] or manifest['baseline'] != project['baseline']:
+        raise ValueError('Baseline profiles differ from project.json')
+    if args.input:
+        if args.input.stat().st_size != project['original']['bytes']:
+            raise ValueError('Japanese ISO size mismatch')
+        with args.input.open('rb') as stream:
+            if hashlib.file_digest(stream, 'sha256').hexdigest() != project['original']['sha256']:
+                raise ValueError('Japanese ISO SHA-256 mismatch')
+    print(json.dumps(dict(ok=True, progress=actual, baseline_parts=len(manifest['delta']['parts']), original_verified=bool(args.input))))
+
+
+if __name__ == '__main__':
+    main()

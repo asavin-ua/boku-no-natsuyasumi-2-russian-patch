@@ -1,0 +1,39 @@
+{
+  "version": "ru-1.0",
+  "artifact": {
+    "path": "boku2-ru-1.0.iso",
+    "bytes": 4394041344,
+    "sha256": "4832f885ec2d1f36b5f3067067bd1e65c0a39c3b827b5dccf5d0439da7e2b2b1"
+  },
+  "original": {
+    "bytes": 3185213440,
+    "sha256": "86fafc71f4ec9b520996db40b0b5e1e70c9b37e5d15f1a79aa8491113d89191e"
+  },
+  "iso_checks": {
+    "translated_positions": 17097,
+    "text_resources": 626,
+    "maps_with_messages": 740,
+    "tables": 5172,
+    "misaligned_tables": 0,
+    "tests_passed_at_build": 108,
+    "japanese_audio_preserved": true
+  },
+  "runtime_checks": {
+    "tested": true,
+    "environment": "PS2 / HDD / Neutrino",
+    "scope": "Day-1 TV room regression",
+    "fixed_in": "ru-1.0",
+    "full_playthrough": false
+  },
+  "limitations": {
+    "full_playthrough": false,
+    "graphics_inventory_complete": false
+  },
+  "repository_checks": {
+    "date": "2026-12-07",
+    "tests_passed": 110,
+    "clean_checkout_audit": true,
+    "clean_build_matches_artifact": true,
+    "movie_cache_hits": 5
+  }
+}

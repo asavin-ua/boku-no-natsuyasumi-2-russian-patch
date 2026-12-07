@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "resource": "character/nikki/nikki.p",
+  "cover_offset": "0xbcd0",
+  "telescope_offset": "0x6bd10",
+  "blank_page_offset": "0x11bd50",
+  "labels": {
+    "series": "СЕРИЯ УЧЕБНЫХ ТЕТРАДЕЙ",
+    "brand": "ЯПОНИКА",
+    "study": "ШКОЛЬНАЯ ТЕТРАДЬ",
+    "lined": "В линейку",
+    "diary": "Дневник с рисунками",
+    "fields": "Год · Класс · Имя"
+  }
+}

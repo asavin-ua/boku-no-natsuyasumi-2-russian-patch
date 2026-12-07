@@ -1,0 +1,15 @@
+{
+  "take_button": {
+    "sprite": [0, 0, 88, 80],
+    "erase_bounds": [17, 34, 79, 68],
+    "source_crop": [3, 0, 81, 80],
+    "destination_bounds": [1, 0, 87, 80],
+    "text_bounds": [24, 37, 78, 60],
+    "font_size": 19,
+    "ink": [25, 23, 21, 255]
+  },
+  "collection_hints": [
+    {"bounds": [200, 538, 272, 584], "text": "Данные", "font_size": 18},
+    {"bounds": [200, 619, 272, 646], "text": "Вставить", "font_size": 16}
+  ]
+}
