@@ -44,6 +44,18 @@ class CyrillicSpacingTests(unittest.TestCase):
         self.assertLessEqual(xs.max(), 8)
         self.assertLessEqual(abs(int(xs.min()) - (9 - int(xs.max()))), 1)
 
+    def test_capitals_and_lowercase_match_dialogue_height_and_keep_accents(self):
+        for char, alias in [('Б', 'В'), ('в', 'о')]:
+            slot = self.alphabets['base'][alias]
+            x, y = slot % 23 * 22, slot // 23 * 22
+            rows = np.nonzero(self.alpha[y:y + 22, x:x + 22])[0]
+            ink = np.nonzero(self.glyph(char))[0]
+            self.assertEqual((ink.min(), ink.max()), (rows.min(), rows.max()))
+        for char in 'ЁЙёй':
+            with self.subTest(char=char):
+                rows = self.glyph(char).any(axis=1)
+                self.assertGreaterEqual(np.count_nonzero(rows[1:] & ~rows[:-1]) + int(rows[0]), 2)
+
     def test_fish_description_alias_uses_narrow_menu_glyphs_not_dialogue_glyphs(self):
         entry = dict(en='Do not rush.', ru='Не спеши.')
         for filename in ('root/fish_info-msg/en.po',

@@ -14,7 +14,7 @@ from ui_graphics import compile_dialog_mode
 from PIL import Image, ImageDraw
 from pss import packets, audio_digest
 
-from game_text import encode, pack_tables, split_tables, split_messages, pack_messages, validate_table_alignment
+from game_text import encode, encode_entry, pack_tables, split_tables, split_messages, pack_messages, validate_table_alignment
 
 
 class FormatTests(unittest.TestCase):
@@ -60,6 +60,21 @@ class FormatTests(unittest.TestCase):
     def test_missing_glyph_is_an_error(self):
         with self.assertRaises(KeyError):
             encode('Ё', {})
+
+    def test_encode_entry_checks_actual_renderer_and_terminator(self):
+        alphabets = {'menu': {'А': 100}, 'base': {'А': 200, 'Б': 201}}
+        entry = dict(id='example', en='', ru='А{STOP}')
+        target = 'img/fish/fishing.msg'
+        self.assertEqual(encode_entry(entry, target, alphabets), struct.pack('<HH', 100, 0x8001))
+        self.assertEqual(encode_entry(entry, 'map/m_a.bin', alphabets), struct.pack('<HH', 200, 0x8000))
+        entry['ru'] = 'Б'
+        with self.assertRaisesRegex(ValueError, 'example.*fishing.msg.*menu'):
+            encode_entry(entry, target, alphabets)
+
+    def test_stop_is_final_in_both_encodings(self):
+        for alternate in (False, True):
+            with self.assertRaisesRegex(ValueError, 'after STOP'):
+                encode('А\n{STOP}А', {'А': 300}, alternate)
 
     def test_reject_pointer_outside_payload(self):
         with self.assertRaises(ValueError):

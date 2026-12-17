@@ -71,6 +71,30 @@ class IntroCacheTests(unittest.TestCase):
         self.renderer.assert_called_once()
         self.ffmpeg.assert_not_called()
 
+    def test_unreadable_cache_is_not_replaced(self):
+        with patch.object(Path, 'open', side_effect=PermissionError), \
+                patch.object(intro_video, '_write_cache') as writer, \
+                self.assertWarnsRegex(RuntimeWarning, 'Cache access denied'):
+            data, report = self.compile()
+        writer.assert_not_called()
+        self.assertFalse(report['cache_written'])
+        self.assertFalse(report['cache_hit'])
+        self.assertEqual(hashlib.sha256(data).hexdigest(), report['output_sha256'])
+
+    def test_denied_cache_write_can_use_render_but_render_failure_is_fatal(self):
+        with patch.object(intro_video, '_write_cache', side_effect=PermissionError), \
+                self.assertWarnsRegex(RuntimeWarning, 'Cache access denied'):
+            _, report = self.compile()
+        self.assertFalse(report['cache_written'])
+        self.renderer.side_effect = PermissionError('render failed')
+        with self.assertRaisesRegex(PermissionError, 'render failed'):
+            self.compile()
+
+    def test_other_cache_errors_are_not_silenced(self):
+        with patch.object(intro_video, '_write_cache', side_effect=OSError('disk full')):
+            with self.assertRaisesRegex(OSError, 'disk full'):
+                self.compile()
+
     def test_other_translations_and_reference_notes_do_not_invalidate(self):
         first, _ = self.compile()
         (self.root / 'sources').mkdir(exist_ok=True)

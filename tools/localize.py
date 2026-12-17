@@ -1,5 +1,4 @@
 from pathlib import Path
-import collections
 import json
 import re
 
@@ -11,6 +10,7 @@ def apply_translations(catalog):
     common = json.loads((sources / 'common.json').read_text(encoding='utf-8'))
     text_rules = json.loads((sources / 'text_rules.json').read_text(encoding='utf-8'))
     rules = text_rules['japanese_overrides']
+    speakers = text_rules.get('speakers', {})
     menu_font_ja = set(text_rules.get('menu_font_ja', []))
     explicit = {}
     translation_files = [sources / 'ru.tsv', *sorted((sources / 'dialogue').glob('*.tsv'))]
@@ -57,6 +57,18 @@ def apply_translations(catalog):
         fixed = lambda text: [t for t in tokens(text) if t != '{BREAK}']
         if fixed(controls_source) != fixed(ru):
             raise ValueError('Control code mismatch for ' + entry['id'])
+        if '{STOP}' in ru and not ru.endswith('{STOP}'):
+            raise ValueError('Text after STOP for ' + entry['id'])
+        if ('{BREAK}' in controls_source) != ('{BREAK}' in ru):
+            raise ValueError('BREAK mode mismatch for ' + entry['id'])
+        # English speaker labels can disagree with the Japanese dialogue.
+        speaker, quote, _ = entry['ja'].partition('「')
+        if speaker and quote:
+            allowed = speakers.get(speaker)
+            if not allowed:
+                raise ValueError(f"Unknown Japanese speaker {speaker!r} for {entry['id']}")
+            if not any(ru.startswith(name + ':\n') for name in allowed):
+                raise ValueError(f"Speaker mismatch for {entry['id']}: expected {allowed}")
         entry['ru'] = ru
         entry['status'] = 'draft'
     coverage_path = sources / 'text-coverage.json'

@@ -35,16 +35,14 @@ from text_coverage import audit_coverage
 from native_ui import compile_native_ui
 from fortunes import compile_fortunes
 from fishing import compile_fishing, compile_fishing_layout, RESOURCE as FISHING_RESOURCE, MESSAGES as FISHING_MESSAGES
-from game_text import (encode, split_messages, pack_messages,
+from game_text import (encode_entry, split_messages, pack_messages,
                        split_tables, pack_tables, split_map, pack_map,
-                       resource_location, ON_MEM_EVENT, event_tables, pack_event, font_style,
+                       resource_location, ON_MEM_EVENT, event_tables, pack_event,
                        validate_table_alignment)
 
 ROOT = Path(__file__).resolve().parents[1]
 PROJECT = json.loads((ROOT / 'project.json').read_text(encoding='utf-8'))
 OUTPUT = ROOT / PROJECT['paths']['output_iso']
-ALT = {'turi_info.msg', 'phot_info.msg', 'okan_info.msg', 'item_info.msg',
-       'insect_menu.msg', 'fishing.msg', 'fish_info.msg'}
 
 
 def patch_iso(base, output, replacements):
@@ -136,7 +134,7 @@ def compile_candidate(original_path, OUTPUT, candidate, handles):
                 continue
             target, pos = resolved
             previous = modifications[target].get(pos)
-            if previous and previous['ru'] != entry['ru']:
+            if previous and encode_entry(previous, target, alphabets) != encode_entry(entry, target, alphabets):
                 raise ValueError('Conflicting translations for ' + target + str(pos))
             modifications[target][pos] = entry
     img_changes = {'system/bk_font.tms': font}
@@ -185,14 +183,13 @@ def compile_candidate(original_path, OUTPUT, candidate, handles):
         for (table, line), entry in sorted(edits.items()):
             if table >= len(tables) or line >= len(tables[table][2]):
                 raise ValueError('Out-of-range PO location: ' + target + str((table, line)))
-            style = font_style(entry, target)
             if 'expected_source_sha256' in entry:
                 source_hash = hashlib.sha256(tables[table][2][line]).hexdigest()
                 if source_hash not in entry['expected_source_sha256']:
                     raise ValueError('Unexpected original additional text: ' + target + str((table,line)))
             if 'expected_original' in entry and tables[table][2][line] != bytes.fromhex(entry['expected_original']):
                 raise ValueError('Unexpected original choice text: ' + target + str((table, line)))
-            data = encode(entry['ru'], alphabets[style], alternate=not is_map and Path(name).name in ALT)
+            data = encode_entry(entry, target, alphabets)
             tables[table][2][line] = data
             expected.append((target, table, line, data))
             inserted += 1
@@ -244,6 +241,8 @@ def compile_candidate(original_path, OUTPUT, candidate, handles):
     handles.callback(output.file.close)
     if output.read('scps_150.26') != executable:
         raise ValueError('Native menu executable read-back mismatch')
+    if output.read('boku2.crc') != crc:
+        raise ValueError('Font widths and battle subtitles read-back mismatch')
     for name, data in fortune_changes.items():
         if output.read(name) != data:
             raise ValueError('Fortune map read-back mismatch: ' + name)

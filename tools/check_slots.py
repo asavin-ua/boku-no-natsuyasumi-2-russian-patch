@@ -6,7 +6,7 @@ from pathlib import Path
 
 from disc import Disc, img_entries
 from game_text import (split_tables, split_map, split_messages, resource_location,
-                       ON_MEM_EVENT, event_tables)
+                       ON_MEM_EVENT, event_tables, alternate_mode)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -42,7 +42,7 @@ def audit(disc, catalog):
             values = list(struct.unpack('<' + 'H' * (len(raw) // 2), raw[:len(raw) // 2 * 2]))
             glyphs = []
             i = 0
-            alternate = target.rsplit('/', 1)[-1] in {'turi_info.msg', 'phot_info.msg', 'okan_info.msg', 'item_info.msg', 'insect_menu.msg', 'fishing.msg', 'fish_info.msg'}
+            alternate = alternate_mode(target)
             while i < len(values):
                 value = values[i]
                 if value == 0x8000:

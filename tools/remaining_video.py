@@ -13,7 +13,7 @@ import re
 import tempfile
 
 from intro_video import (run_ffmpeg, ffmpeg, ass_time, decoded_frame_hashes,
-                         ENCODING_ARGS)
+                         ENCODING_ARGS, publish_cache)
 from pss import elementary_video, audio_digest, replace_video, video_info
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -241,8 +241,8 @@ def compile_remaining_video(read_japanese, read_english):
         cached = read_cache(folder, key, inputs, japanese, movie)
         if cached is None:
             data, report = render_movie(japanese, english, movie)
-            write_cache(folder, key, inputs, data, report)
-            report = dict(report, cache_hit=False, cache_key=key)
+            saved = publish_cache(write_cache, folder, 'movie.pss', key, inputs, data, report)
+            report = dict(report, cache_hit=False, cache_key=key, cache_written=saved)
         else:
             data, report = cached
         replacements[movie['movie']] = data

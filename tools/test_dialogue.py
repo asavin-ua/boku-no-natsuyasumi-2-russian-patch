@@ -45,6 +45,43 @@ class DialogueTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Duplicate translation ID'):
             localize.apply_translations([dict(id='a', ja='x', en='one')])
 
+    def test_japanese_speaker_takes_precedence_over_english_or_missing_label(self):
+        self.write('text_rules.json', json.dumps({
+            'japanese_overrides': {}, 'speakers': {'タケシ': ['Такэси'], '二人': ['Оба', 'Хором']}
+        }))
+        for en in ('Shigeru:\n"Hi!"', ''):
+            entry = dict(id='a', ja='タケシ「やあ!」', en=en)
+            self.write('ru.tsv', 'a\tСигэру:\\n«Привет!»\n')
+            with self.assertRaisesRegex(ValueError, 'Speaker mismatch for a'):
+                localize.apply_translations([entry])
+            self.write('ru.tsv', 'a\tТакэси:\\n«Привет!»\n')
+            localize.apply_translations([entry])
+        for label in ('Оба', 'Хором'):
+            self.write('ru.tsv', f'a\t{label}:\\n«Привет!»\n')
+            localize.apply_translations([dict(id='a', ja='二人「やあ!」', en='')])
+
+    def test_break_count_can_change_but_mode_must_match(self):
+        entry = dict(id='a', ja='', en='first{BREAK}second{STOP}')
+        self.write('ru.tsv', 'a\tА{BREAK}Б{BREAK}В{STOP}\n')
+        localize.apply_translations([entry])
+        self.write('ru.tsv', 'a\tАБВ{STOP}\n')
+        with self.assertRaisesRegex(ValueError, 'BREAK mode'):
+            localize.apply_translations([entry])
+        entry['en'] = 'first{STOP}'
+        self.write('ru.tsv', 'a\tА{BREAK}Б{STOP}\n')
+        with self.assertRaisesRegex(ValueError, 'BREAK mode'):
+            localize.apply_translations([entry])
+
+    def test_missing_speaker_rules_cannot_silently_disable_check(self):
+        self.write('ru.tsv', 'a\tТакэси:\\n«Привет!»\n')
+        with self.assertRaisesRegex(ValueError, 'Unknown Japanese speaker'):
+            localize.apply_translations([dict(id='a', ja='タケシ「やあ!」', en='')])
+
+    def test_stop_cannot_hide_trailing_text(self):
+        self.write('ru.tsv', 'a\tСлова{STOP}Пропуск\n')
+        with self.assertRaisesRegex(ValueError, 'after STOP'):
+            localize.apply_translations([dict(id='a', ja='', en='Words{STOP}')])
+
     def test_timed_pages_cannot_be_dropped_or_reordered(self):
         self.write('dialogue/a.tsv', 'a\tТекст{WAIT=0x20}Ещё{WAIT=0x10}{STOP}\n')
         with self.assertRaisesRegex(ValueError, 'Control code mismatch'):

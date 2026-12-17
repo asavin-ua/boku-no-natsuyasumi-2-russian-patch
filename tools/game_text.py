@@ -4,6 +4,21 @@ import struct
 from pathlib import Path
 
 ON_MEM_EVENT = 'img/data/map/evt/on_mem_event.bin'
+ALTERNATE_MESSAGES = {'turi_info.msg', 'phot_info.msg', 'okan_info.msg', 'item_info.msg',
+                      'insect_menu.msg', 'fishing.msg', 'fish_info.msg'}
+
+
+def alternate_mode(target):
+    return not target.startswith('map/') and Path(target).name in ALTERNATE_MESSAGES
+
+
+def encode_entry(entry, target, alphabets):
+    """Use the same font and terminator for audit, preflight and installation."""
+    style = font_style(entry, target)
+    try:
+        return encode(entry['ru'], alphabets[style], alternate_mode(target))
+    except (KeyError, ValueError, struct.error) as exc:
+        raise ValueError(f"Cannot encode {entry['id']} in {target} ({style}): {exc}") from exc
 
 
 def font_style(entry, target):
@@ -183,6 +198,8 @@ def pack_event(components, tables, edited_components):
 
 def encode(text, alphabet, alternate=False):
     """Strictly reject missing glyphs and unsupported controls instead of dropping them."""
+    if '{STOP}' in text and text.partition('{STOP}')[2]:
+        raise ValueError('Text after STOP')
     result = bytearray()
     i = 0
     while i < len(text):

@@ -39,14 +39,23 @@ def generate(data, crc):
     if len(needed) > len(slots):
         raise ValueError('Not enough blank cells')
     # A system font is a local build input; no proprietary font file is redistributed.
-    font = ImageFont.truetype(font_path('arial.ttf'), 18)
+    # Match the existing Latin capitals (15 px) and lowercase (11 px).
+    # At 20 px the accents of Ё and Й extend beyond the 17 px above the baseline.
+    font = ImageFont.truetype(font_path('arial.ttf'), 20)
+    accented = ImageFont.truetype(font_path('arial.ttf'), 19)
+    # Compensate for thin strokes after horizontal compression to menu width.
+    coverage = np.rint(255 * (np.arange(256) / 255) ** 0.65).astype(np.int16)
     mapping = dict(zip(needed, slots))
     crc = bytearray(crc)
     width_offset = 0x16374
     for char, slot in mapping.items():
         tile = Image.new('L', (32, 22))
         draw = ImageDraw.Draw(tile)
-        draw.text((2, 17), char, fill=255, font=font, anchor='ls')
+        face = accented if char in 'ЁЙ' else font
+        top, bottom = face.getbbox(char, anchor='ls')[1::2]
+        if top < -17 or bottom > 5:
+            raise ValueError('Glyph exceeds vertical bounds: ' + char)
+        draw.text((2, 17), char, fill=255, font=face, anchor='ls')
         bounds = tile.getbbox()
         if bounds is None:
             raise ValueError('Empty glyph: ' + char)
@@ -57,7 +66,7 @@ def generate(data, crc):
         if tile.width > 9:
             tile = tile.resize((9, 22), Image.Resampling.LANCZOS)
         bearing = (10 - tile.width) // 2
-        mask = np.array(tile, dtype=np.int16)
+        mask = coverage[np.asarray(tile)]
         # Retain the original palette, including PS2's half-range alpha.
         alpha = np.minimum(palette[:, 3].astype(np.int16) * 2, 255)
         closest = np.argmin(np.abs(mask[:, :, None] - alpha), axis=2).astype(np.uint8)

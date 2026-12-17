@@ -8,7 +8,7 @@ import struct
 
 from cyrillic import generate
 from disc import Disc, img_entries, SECTOR
-from game_text import (encode, split_map, split_tables, split_messages,
+from game_text import (encode_entry, split_map, split_tables, split_messages,
                        pack_tables, resource_location, ON_MEM_EVENT, event_tables,
                        pack_event, font_style)
 from localize import apply_translations
@@ -36,10 +36,7 @@ def main(iso):
                 continue
             target, pos = resolved
             style = font_style(entry, target)
-            alternate = not target.startswith('map/') and Path(target).name in {
-                'turi_info.msg', 'phot_info.msg', 'okan_info.msg', 'item_info.msg',
-                'insect_menu.msg', 'fishing.msg', 'fish_info.msg'}
-            data = encode(entry['ru'], alphabets[style], alternate)
+            data = encode_entry(entry, target, alphabets)
             if pos in edits[target] and edits[target][pos] != data:
                 raise ValueError('Conflicting translation: ' + target + str(pos))
             edits[target][pos] = data

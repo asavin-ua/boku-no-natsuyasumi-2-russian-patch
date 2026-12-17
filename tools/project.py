@@ -26,13 +26,26 @@ def main():
         return
     from prepare import read_catalog
     from localize import apply_translations
-    from game_text import resource_location
-    from cyrillic import CYRILLIC
+    from game_text import encode_entry, resource_location
+    from cyrillic import generate
     catalog, stats = read_catalog()
     apply_translations(catalog)
     translated = [e for e in catalog if e['ru']]
-    positions = {resolved for e in translated for occurrence in e['occurrences']
-                 if (resolved := resource_location(occurrence)) is not None}
+    speaker_checks = sum(1 for e in translated if '「' in e['ja'] and not e['ja'].startswith('「'))
+    if speaker_checks != project['dialogue']['japanese_speaker_checks']:
+        raise ValueError(f'Update Japanese speaker count in project.json: {speaker_checks}')
+    _, _, alphabets, _ = generate(
+        (ROOT / 'resources/templates/bk_font.tms').read_bytes(),
+        bytes(0x16374) + (ROOT / 'resources/templates/font-widths.bin').read_bytes())
+    positions = {}
+    for entry in translated:
+        for occurrence in entry['occurrences']:
+            resolved = resource_location(occurrence)
+            if resolved is None:
+                continue
+            data = encode_entry(entry, resolved[0], alphabets)
+            if positions.setdefault(resolved, data) != data:
+                raise ValueError(f'Conflicting translations for {resolved}')
     actual = dict(unique_pairs=len(catalog), total_occurrences=stats['occurrences'],
                   translated_unique=len(translated), inserted_occurrences=len(positions))
     if actual != project['progress']:
@@ -41,14 +54,6 @@ def main():
     coverage = audit_coverage(catalog)
     if coverage != project['catalog_coverage']:
         raise ValueError('Update project.json coverage: ' + repr(coverage))
-    import re
-    supported = set(CYRILLIC + '«»№–…—\n')
-    for name in ['font-inject.txt', 'font-inject-menus.txt', 'font-inject-simon.txt']:
-        supported.update((ROOT / 'reference/fonts' / name).read_text(encoding='utf-8'))
-    for entry in translated:
-        text = re.sub(r'\{(?:WAIT=[^}]+|BREAK|STOP)\}', '', entry['ru'])
-        if set(text) - supported:
-            raise ValueError('Unsupported characters for ' + entry['id'])
     for value in project['paths'].values():
         path = (ROOT / value).resolve()
         if not path.is_relative_to(ROOT):
@@ -84,7 +89,8 @@ def main():
         with args.input.open('rb') as stream:
             if hashlib.file_digest(stream, 'sha256').hexdigest() != project['original']['sha256']:
                 raise ValueError('Japanese ISO SHA-256 mismatch')
-    print(json.dumps(dict(ok=True, progress=actual, baseline_parts=len(manifest['delta']['parts']), original_verified=bool(args.input))))
+    print(json.dumps(dict(ok=True, progress=actual, japanese_speaker_checks=speaker_checks,
+                          baseline_parts=len(manifest['delta']['parts']), original_verified=bool(args.input))))
 
 
 if __name__ == '__main__':

@@ -7,6 +7,7 @@ import json
 import re
 import subprocess
 import tempfile
+import warnings
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'sources/video/m14.json'
@@ -240,6 +241,23 @@ def _write_cache(folder, key, inputs, data, report):
         metadata.replace(folder / 'manifest.json')
 
 
+def publish_cache(writer, folder, filename, key, inputs, data, report):
+    """A checked render is usable even if this user cannot update the cache."""
+    try:
+        # Never replace an existing pair we were unable to inspect.
+        for name in ('manifest.json', filename):
+            try:
+                with (folder / name).open('rb'):
+                    pass
+            except FileNotFoundError:
+                continue
+        writer(folder, key, inputs, data, report)
+    except PermissionError:
+        warnings.warn(f"Cache access denied for {report['movie']}. Using verified render.", RuntimeWarning)
+        return False
+    return True
+
+
 def compile_intro(japanese_pss, english_pss):
     source = load_subtitles()
     key, inputs = cache_key(japanese_pss, english_pss, source)
@@ -249,5 +267,5 @@ def compile_intro(japanese_pss, english_pss):
         data, report = cached
         return data, dict(report, cache_hit=True, cache_key=key)
     data, report = _render_intro(japanese_pss, english_pss, source)
-    _write_cache(folder, key, inputs, data, report)
-    return data, dict(report, cache_hit=False, cache_key=key)
+    saved = publish_cache(_write_cache, folder, 'm14.pss', key, inputs, data, report)
+    return data, dict(report, cache_hit=False, cache_key=key, cache_written=saved)

@@ -1,6 +1,6 @@
 {
   "name": "boku-no-natsuyasumi-2-russian-patch",
-  "version": "ru-1.0",
+  "version": "ru-1.1",
   "status": "text-beta",
   "platform": "PS2",
   "serial": "SCPS-15026",
@@ -19,9 +19,11 @@
     "player_text_inventory_complete": false,
     "graphics_inventory_complete": false,
     "runtime_tested": true,
+    "emulator_tested": true,
+    "emulator_test_scope": "Game runs in an emulator. Individual scenes and full playthrough unconfirmed.",
     "full_playthrough_confirmed": false,
-    "hardware_tested": true,
-    "hardware_test_scope": "Day-1 TV room freeze resolved on PS2 with HDD through Neutrino; full playthrough not verified",
+    "hardware_tested": false,
+    "hardware_test_scope": "Only ru-1.0 was checked for the day-1 TV room regression on PS2 / HDD / Neutrino",
     "report": "reference/verification.json"
   },
   "graphics": {
@@ -47,6 +49,11 @@
     "translated_map_catalog_entries": 4728,
     "on_memory_event_messages": 12,
     "dinner_quiz_entries": 30,
+    "japanese_speaker_checks": 4429,
+    "revised_entries": 59,
+    "revised_positions": 157,
+    "corrected_speaker_entries": 7,
+    "corrected_speaker_positions": 18,
     "status": "draft-not-playthrough-tested"
   },
   "video": {
@@ -80,7 +87,7 @@
     "reports": "reports",
     "work": "work",
     "build": ".",
-    "output_iso": "boku2-ru-1.0.iso",
+    "output_iso": "boku2-ru-1.1.iso",
     "video_subtitles": "sources/video/m14.json"
   },
   "upstream": {
@@ -168,6 +175,9 @@
     "description_font_emulator_tested": false
   },
   "font_spacing": {
+    "cyrillic_font_px": 20,
+    "accented_capitals_px": 19,
+    "coverage_exponent": 0.65,
     "menu_advance_px": 10,
     "new_glyph_max_width_px": 9,
     "narrow_glyphs_centered": true,
@@ -183,9 +193,9 @@
       "map/m_d09100.bin"
     ],
     "japanese_preserved": true,
-    "status": "partially-tested",
+    "status": "previous-version-partially-tested",
     "included_in_current_iso": true,
-    "emulator_tested": true,
+    "emulator_tested": false,
     "all_variants_emulator_tested": false
   },
   "translation_basis": {
@@ -223,7 +233,8 @@
     "emulator_tested": false
   },
   "hardware_compatibility": {
-    "tested": true,
+    "tested": false,
+    "previously_tested_version": "ru-1.0",
     "environment": "PS2 / HDD / Neutrino",
     "scope": "Day-1 TV room regression",
     "fixed_in": "ru-1.0",

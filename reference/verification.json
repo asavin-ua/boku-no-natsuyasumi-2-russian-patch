@@ -1,9 +1,9 @@
 {
-  "version": "ru-1.0",
+  "version": "ru-1.1",
   "artifact": {
-    "path": "boku2-ru-1.0.iso",
-    "bytes": 4394041344,
-    "sha256": "4832f885ec2d1f36b5f3067067bd1e65c0a39c3b827b5dccf5d0439da7e2b2b1"
+    "path": "boku2-ru-1.1.iso",
+    "bytes": 4395960320,
+    "sha256": "0b7a73754b748640c8aa8563289059f26b1e464867bc2b73d60cbe93f1b86c27"
   },
   "original": {
     "bytes": 3185213440,
@@ -15,10 +15,25 @@
     "maps_with_messages": 740,
     "tables": 5172,
     "misaligned_tables": 0,
-    "tests_passed_at_build": 108,
+    "tests_passed_at_build": 119,
+    "font_atlas_and_widths_verified": true,
+    "unchanged_img_members_verified": 1612,
+    "max_table_bytes": 14964,
+    "max_map_line_width_px": 456,
+    "movie_hashes_different_from_ru_1_0_report": ["movie/m06.pss"],
+    "m06_decoded_frames_verified": 150,
+    "m06_sha256": "bd621562bd04d8d365c8897f09941d26417c55e3f9d82a17eaf94a9ce1d67a16",
     "japanese_audio_preserved": true
   },
   "runtime_checks": {
+    "tested": true,
+    "emulator_tested": true,
+    "scope": "Game runs in an emulator. Individual scenes and full playthrough unconfirmed.",
+    "hardware_tested": false,
+    "full_playthrough": false
+  },
+  "previous_runtime_checks": {
+    "version": "ru-1.0",
     "tested": true,
     "environment": "PS2 / HDD / Neutrino",
     "scope": "Day-1 TV room regression",
@@ -30,10 +45,15 @@
     "graphics_inventory_complete": false
   },
   "repository_checks": {
-    "date": "2026-12-07",
-    "tests_passed": 110,
-    "clean_checkout_audit": true,
-    "clean_build_matches_artifact": true,
-    "movie_cache_hits": 5
+    "date": "2026-12-17",
+    "tests_passed": 120,
+    "japanese_speaker_checks": 4429,
+    "revised_entries": 59,
+    "revised_positions": 157,
+    "corrected_speaker_entries": 7,
+    "corrected_speaker_positions": 18,
+    "original_iso_audit": true,
+    "distribution_verified": true,
+    "movie_cache_hits": 0
   }
 }
