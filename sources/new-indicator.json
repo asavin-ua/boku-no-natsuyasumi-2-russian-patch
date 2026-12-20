@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "new": "НОВОЕ",
+  "new_short": "НОВ.",
+  "big": "КРУП.",
+  "big_small": "БОЛ.",
+  "font": "arialbd.ttf",
+  "new_font_size": 16,
+  "new_short_font_size": 13,
+  "big_font_size": 12,
+  "big_small_font_size": 10
+}

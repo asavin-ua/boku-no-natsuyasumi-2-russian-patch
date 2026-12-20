@@ -1,0 +1,104 @@
+{
+  "format": 2,
+  "source": {
+    "bytes": 3185213440,
+    "sha256": "86fafc71f4ec9b520996db40b0b5e1e70c9b37e5d15f1a79aa8491113d89191e"
+  },
+  "baseline": {
+    "version": "Hilltop v1.2",
+    "bytes": 3576135680,
+    "sha256": "12a906c0eb77af89bf64729a6d1241a1f9481973d1d85744a0d54e364de095c2"
+  },
+  "delta": {
+    "path": "resources/baseline/files.bin",
+    "bytes": 12011818,
+    "sha256": "ca4696f650a4e8902a0f83e9014c815c233a183f9ad7007d785c98799cfa0fd5",
+    "files": 633
+  },
+  "credits": {
+    "movie/m15.pss": {
+      "first_frame": 2927,
+      "end_frame": 9139,
+      "verified_from": 2960,
+      "bytes": 115607887,
+      "sha256": "9855cb145d7300fee9ed3a490986663b53c4e756a3266d5cd7a3d260de53fb50",
+      "parts": [
+        {
+          "path": "resources/baseline/m15-00.zst",
+          "bytes": 67108864,
+          "sha256": "297103ee9323c51812160083877ab373a4aa11acc64260d428f9cd26d2dde0ce"
+        },
+        {
+          "path": "resources/baseline/m15-01.zst",
+          "bytes": 34146353,
+          "sha256": "f9904e94a09e4e6d7ed11ee649c253bc2c94c83dfff24047919d136798115c96"
+        }
+      ]
+    },
+    "movie/m14.pss": {
+      "first_frame": 4172,
+      "end_frame": 7314,
+      "verified_from": 4200,
+      "bytes": 47771600,
+      "sha256": "e297e5431f9d0dc83f70b20ee9faf0aa5a0778d81467df981de99695081e47bc",
+      "parts": [
+        {
+          "path": "resources/baseline/m14-00.zst",
+          "bytes": 34595137,
+          "sha256": "79a3b372beb942370bbca338ebc5ac561931f0ed8a19ef37c3be070b232ebb77"
+        }
+      ]
+    },
+    "movie/m22.pss": {
+      "first_frame": 2927,
+      "end_frame": 9139,
+      "verified_from": 2960,
+      "bytes": 114617456,
+      "sha256": "5b5e41954c8fdaaa48685278993591df319e0426a6783e67da2a72805b8a572e",
+      "parts": [
+        {
+          "path": "resources/baseline/m22-00.zst",
+          "bytes": 67108864,
+          "sha256": "6cd9f09ab80d494388c48f617535266e0ad87dd056b40037eb090b7d383dcdad"
+        },
+        {
+          "path": "resources/baseline/m22-01.zst",
+          "bytes": 33089776,
+          "sha256": "8db70b2b2733d336f543ff3db1377688444408ba7c9a0db6819672d5ae38a7a2"
+        }
+      ]
+    }
+  },
+  "inputs": [
+    {
+      "path": "reference/text-catalog.json",
+      "bytes": 3594548,
+      "sha256": "a07efaadc61ad4c1303000d0a6f512561dcdc0929cfb97a998ea3101e67119e9"
+    },
+    {
+      "path": "reference/fonts/font-inject.txt",
+      "bytes": 4852,
+      "sha256": "701798cb89624ad8af259b552efe3b7c6532bc93b63f5631daab0e69073fd0f2"
+    },
+    {
+      "path": "reference/fonts/font-inject-menus.txt",
+      "bytes": 4847,
+      "sha256": "d8c6d1f444c8775f7340ad296993e60255ba8f0dc138b8dc6eb65ff8256d469e"
+    },
+    {
+      "path": "reference/fonts/font-inject-simon.txt",
+      "bytes": 4848,
+      "sha256": "9021ce8e9a9fe983effdba03f002ed60a5145f5970e48f37976e16424b63f49c"
+    },
+    {
+      "path": "resources/templates/bk_font.tms",
+      "bytes": 426880,
+      "sha256": "04d8096f79fb2a0e45b57408565c14ac45e7961b1e56f2c94bd12c4ad4889385"
+    },
+    {
+      "path": "resources/templates/font-widths.bin",
+      "bytes": 1058,
+      "sha256": "415904963af434dcafc67160c346e92f955494ac67fde0e6b9d691ecff5963fa"
+    }
+  ]
+}

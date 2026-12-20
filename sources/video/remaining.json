@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "policy": "Translate plot subtitles; retain English titles, staff credits and the Latin BOKU name painted on the rocket.",
+  "restore_japanese": ["movie/m02.pss"],
+  "cue_sets": {
+    "ferry": [
+      {"id": "ferry-001", "start_frame": 6, "end_frame": 144, "kind": "announcement", "text": "(Приятного путешествия до Сиодатэ!)", "en": "Please relax and enjoy the short ride to Shiodate."}
+    ],
+    "ending": [
+      {"id": "ending-001", "start_frame": 0, "end_frame": 201, "kind": "announcement", "text": "Спасибо, что выбрали\nпаром до Сиодатэ.", "en": "Thank you for choosing the Shiodate ferry service today."},
+      {"id": "ending-002", "start_frame": 201, "end_frame": 354, "kind": "announcement", "text": "Мы прибудем в порт Сиодатэ\nпримерно через сорок минут.", "en": "This vessel will be arriving at Shiodate Harbor in about forty minutes' time."},
+      {"id": "ending-003", "start_frame": 630, "end_frame": 768, "kind": "dialogue", "text": "Ничего себе... Боку, ракета!\nРакета!", "en": "No way... Boku look, the rocket! The rocket!"},
+      {"id": "ending-004", "start_frame": 768, "end_frame": 824, "kind": "dialogue", "text": "Это трёхступенчатая ракета Ё!", "en": "It's Yoh's three stage rocket!"},
+      {"id": "ending-005", "start_frame": 824, "end_frame": 889, "kind": "dialogue", "text": "Ой! Куда она на этот раз рухнет?", "en": "Gehhh? Where's it going to crash this time?"},
+      {"id": "ending-006", "start_frame": 889, "end_frame": 954, "kind": "dialogue", "text": "— Нет, она не упадёт!\n— А?..", "en": "No, it won't crash! / Ehh?"},
+      {"id": "ending-007", "start_frame": 1020, "end_frame": 1106, "kind": "dialogue", "text": "Не падай, не падай,\nне падай...", "en": "You won't fail, you won't fail, you won't fail..."},
+      {"id": "ending-008", "start_frame": 1182, "end_frame": 1244, "kind": "dialogue", "text": "Вижу!", "en": "I see it!"},
+      {"id": "ending-009", "start_frame": 1302, "end_frame": 1373, "kind": "dialogue", "text": "О-она летит прямо вверх!", "en": "It-It's going straight up!"},
+      {"id": "ending-010", "start_frame": 1412, "end_frame": 1484, "kind": "dialogue", "text": "Ура!", "en": "Hooray!"},
+      {"id": "ending-011", "start_frame": 2742, "end_frame": 2851, "kind": "narration", "text": "Воспоминания, которые подарило то лето...", "en": "The memories that I made that summer"},
+      {"id": "ending-012", "start_frame": 2851, "end_frame": 2954, "kind": "narration", "text": "...я не забуду никогда.", "en": "would never, ever be forgotten."}
+    ],
+    "ferry-closing": [
+      {"id": "ferry-closing-001", "start_frame": 8766, "end_frame": 9018, "kind": "announcement", "text": "Будем рады видеть вас снова.\nСпасибо, что выбрали паром до Сиодатэ.", "en": "Finally, we hope to make your future travels as enjoyable as possible. Thank you for choosing the Shiodate ferry service."}
+    ]
+  },
+  "movies": [
+    {"movie": "movie/m06.pss", "width": 320, "height": 240, "fps": 30, "frame_count": 150, "font_size": 12, "margin": 10, "cue_sets": ["ferry"], "segments": [{"source": "japanese", "start_frame": 0, "end_frame": 150}]},
+    {"movie": "movie/m21.pss", "width": 320, "height": 240, "fps": 30, "frame_count": 150, "font_size": 12, "margin": 10, "cue_sets": ["ferry"], "segments": [{"source": "japanese", "start_frame": 0, "end_frame": 150}]},
+    {"movie": "movie/m15.pss", "width": 640, "height": 480, "fps": 30, "frame_count": 9139, "font_size": 22, "margin": 32, "cue_sets": ["ending", "ferry-closing"], "segments": [{"source": "japanese", "start_frame": 0, "end_frame": 2960}, {"source": "english", "start_frame": 2960, "end_frame": 8765}, {"source": "japanese", "start_frame": 8765, "end_frame": 9018}, {"source": "english", "start_frame": 9018, "end_frame": 9139}]},
+    {"movie": "movie/m22.pss", "width": 640, "height": 480, "fps": 30, "frame_count": 9139, "font_size": 22, "margin": 32, "cue_sets": ["ending"], "segments": [{"source": "japanese", "start_frame": 0, "end_frame": 2960}, {"source": "english", "start_frame": 2960, "end_frame": 9139}]}
+  ]
+}

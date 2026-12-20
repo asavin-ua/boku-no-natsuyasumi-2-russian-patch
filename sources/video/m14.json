@@ -1,0 +1,208 @@
+{
+  "format": 1,
+  "movie": "movie/m14.pss",
+  "width": 640,
+  "height": 480,
+  "fps": 30,
+  "frame_count": 7314,
+  "date_card": {
+    "text": "1 августа 1975 года",
+    "start_frame": 0,
+    "end_frame": 150,
+    "erase_start_frame": 0,
+    "erase_end_frame": 151,
+    "position": [320, 224],
+    "font_size": 24,
+    "fade_in_frames": 60,
+    "fade_out_frames": 30
+  },
+  "timing": "Zero-based decoded display frames; start inclusive, end exclusive",
+  "translation_status": "draft",
+  "source": "English subtitles burned into Hilltop v1.2 M14.PSS; no standalone subtitle source found in upstream",
+  "notes": [
+    "Japanese audio is preserved and is not translated or re-recorded.",
+    "The first homesick line is spoken by Yasuko, who later explains that she has been living and attending high school in Tokyo since spring.",
+    "Dialogue boundaries were checked frame by frame using English/Japanese video differences.",
+    "Per user instruction, the English title and staff credits remain unchanged; no Russian credit overlays are included."
+  ],
+  "cues": [
+    {
+      "id": "m14-001",
+      "kind": "narration",
+      "start_frame": 423,
+      "end_frame": 553,
+      "en": "The white and woolly clouds\nrose high above the sea.",
+      "text": "Белые пушистые облака\nвысоко поднимались над морем."
+    },
+    {
+      "id": "m14-002",
+      "kind": "dialogue",
+      "start_frame": 916,
+      "end_frame": 1060,
+      "speaker": "Yasuko",
+      "en": "Get this, mister boatman—\nI didn't get homesick at all!",
+      "text": "Знаете, дяденька, я совсем\nне тосковала по дому!"
+    },
+    {
+      "id": "m14-003",
+      "kind": "dialogue",
+      "start_frame": 1098,
+      "end_frame": 1140,
+      "speaker": "Yasuko",
+      "en": "Wild, right?",
+      "text": "Здорово, правда?"
+    },
+    {
+      "id": "m14-004",
+      "kind": "dialogue",
+      "start_frame": 1174,
+      "end_frame": 1297,
+      "speaker": "Yasuko",
+      "en": "La-la-la-la...",
+      "text": "Ля-ля-ля-ля…"
+    },
+    {
+      "id": "m14-005",
+      "kind": "dialogue",
+      "start_frame": 1430,
+      "end_frame": 1553,
+      "speaker": "Yasuko",
+      "en": "Oh? Boku, you're a new face around here.",
+      "text": "Ой, мальчик! Я тебя здесь\nраньше не видела."
+    },
+    {
+      "id": "m14-006",
+      "kind": "dialogue",
+      "start_frame": 1553,
+      "end_frame": 1607,
+      "speaker": "Yasuko",
+      "en": "Which family do you belong to?",
+      "text": "Ты чей будешь?"
+    },
+    {
+      "id": "m14-007",
+      "kind": "dialogue",
+      "start_frame": 1631,
+      "end_frame": 1741,
+      "en": "There's no way they'd let an elementary school\nstudent make this trip on his own...",
+      "text": "Неужели младшеклассника отпустили\nв такую дорогу одного…"
+    },
+    {
+      "id": "m14-008",
+      "kind": "dialogue",
+      "start_frame": 1780,
+      "end_frame": 1969,
+      "speaker": "Boku",
+      "en": "My mom has a baby due, so I'm staying\nover at my uncle's house this month.",
+      "text": "У мамы скоро родится малыш,\nи я поживу у дяди весь этот месяц."
+    },
+    {
+      "id": "m14-009",
+      "kind": "dialogue",
+      "start_frame": 1992,
+      "end_frame": 2044,
+      "speaker": "Yasuko",
+      "en": "Did you come here all by yourself?",
+      "text": "Ты приехал совсем один?"
+    },
+    {
+      "id": "m14-010",
+      "kind": "dialogue",
+      "start_frame": 2044,
+      "end_frame": 2167,
+      "speaker": "Boku",
+      "en": "Nuh-uh!\nMy dad drove me over to Shiodate Harbor.",
+      "text": "Не-а! Папа довёз меня\nдо гавани Сиодатэ."
+    },
+    {
+      "id": "m14-011",
+      "kind": "dialogue",
+      "start_frame": 2167,
+      "end_frame": 2381,
+      "speaker": "Boku",
+      "en": "But he had to go back to Tokyo early and so\nwe said goodbye a little while ago at the harbor.",
+      "text": "Но папе надо было пораньше в Токио,\nи мы недавно попрощались в гавани."
+    },
+    {
+      "id": "m14-012",
+      "kind": "dialogue",
+      "start_frame": 2414,
+      "end_frame": 2520,
+      "speaker": "Yasuko",
+      "en": "It must feel scary having to\nride the boat on your own.",
+      "text": "Наверное, страшно\nплыть на катере одному?"
+    },
+    {
+      "id": "m14-013",
+      "kind": "dialogue",
+      "start_frame": 2531,
+      "end_frame": 2589,
+      "speaker": "Boku",
+      "en": "Yeah...",
+      "text": "Угу…"
+    },
+    {
+      "id": "m14-014",
+      "kind": "dialogue",
+      "start_frame": 2589,
+      "end_frame": 2672,
+      "speaker": "Boku",
+      "en": "Hey, are you traveling all alone too?",
+      "text": "А ты тоже едешь одна?"
+    },
+    {
+      "id": "m14-015",
+      "kind": "dialogue",
+      "start_frame": 2684,
+      "end_frame": 2739,
+      "speaker": "Yasuko",
+      "en": "Me? Ah-ha-ha~",
+      "text": "Я? Ха-ха-ха!"
+    },
+    {
+      "id": "m14-016",
+      "kind": "dialogue",
+      "start_frame": 2795,
+      "end_frame": 2980,
+      "speaker": "Yasuko",
+      "en": "I've been attending a high school in Tokyo\nsince spring. Been living there too.",
+      "text": "С весны я учусь в старшей школе\nв Токио. Там теперь и живу."
+    },
+    {
+      "id": "m14-017",
+      "kind": "dialogue",
+      "start_frame": 3050,
+      "end_frame": 3143,
+      "speaker": "Yasuko",
+      "en": "So I'm used to doing things alone.",
+      "text": "Так что я привыкла\nвсё делать сама."
+    },
+    {
+      "id": "m14-018",
+      "kind": "dialogue",
+      "start_frame": 3189,
+      "end_frame": 3292,
+      "en": "Yasuko, Fumi is coming into view!",
+      "text": "Ясуко, Фуми уже видно!"
+    },
+    {
+      "id": "m14-019",
+      "kind": "dialogue",
+      "start_frame": 3565,
+      "end_frame": 3670,
+      "speaker": "Yasuko",
+      "en": "There it is, my hometown.",
+      "text": "Вот и мой родной посёлок."
+    },
+    {
+      "id": "m14-020",
+      "kind": "dialogue",
+      "start_frame": 3934,
+      "end_frame": 4119,
+      "en": "Oiiii—!\nListen up Fumi! Yasuko is back!",
+      "text": "Э-э-эй, Фуми!\nЯсуко вернулась!"
+    }
+  ],
+  "credits_policy": "Keep English title/staff credits from Hilltop baseline after frame4200 (140s)",
+  "credits_start_frame": 4200
+}

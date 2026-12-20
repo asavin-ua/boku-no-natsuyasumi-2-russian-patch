@@ -1,0 +1,258 @@
+{
+  "name": "boku-no-natsuyasumi-2-russian-patch",
+  "version": "ru-1.0",
+  "status": "text-beta",
+  "platform": "PS2",
+  "serial": "SCPS-15026",
+  "region": "Japan",
+  "scope": "Russian text; original Japanese audio",
+  "progress": {
+    "unique_pairs": 5374,
+    "total_occurrences": 17194,
+    "translated_unique": 5328,
+    "inserted_occurrences": 17097
+  },
+  "verification": {
+    "direct_japanese_install": true,
+    "standalone_english_iso_required": false,
+    "complete_translation": false,
+    "player_text_inventory_complete": false,
+    "graphics_inventory_complete": false,
+    "runtime_tested": true,
+    "emulator_tested": true,
+    "emulator_test_scope": "Player confirmed game operation, name entry and visible movie subtitles. No full playthrough.",
+    "full_playthrough_confirmed": false,
+    "hardware_tested": false,
+    "hardware_test_scope": "Day-1 TV room regression tested on an earlier build only.",
+    "report": "reference/verification.json"
+  },
+  "graphics": {
+    "translated_labels": 336,
+    "changed_resources": 85
+  },
+  "saveload": {
+    "source": "sources/saveload.json",
+    "translated_messages": 29,
+    "translated_labels": 5,
+    "max_header_chars": 6,
+    "separate_from_catalog": true
+  },
+  "text_rules": {
+    "source": "sources/text_rules.json",
+    "yes_no_occurrences": 216,
+    "yes_no_font": "menu",
+    "native_menu_strings": 7
+  },
+  "dialogue": {
+    "source_directory": "sources/dialogue",
+    "map_catalog_entries": 4728,
+    "translated_map_catalog_entries": 4728,
+    "on_memory_event_messages": 12,
+    "dinner_quiz_entries": 30,
+    "japanese_speaker_checks": 4429,
+    "revised_entries": 59,
+    "revised_positions": 157,
+    "corrected_speaker_entries": 7,
+    "corrected_speaker_positions": 18,
+    "status": "draft-not-playthrough-tested"
+  },
+  "video": {
+    "movie": "movie/m14.pss",
+    "translated_cues": 20,
+    "translated_date_cards": 1,
+    "date_card_text": "1 августа 1975 года",
+    "frames": 7314,
+    "fps": 30,
+    "english_credits_from_frame": 4200,
+    "credits_policy": "English movie title and staff credits retained",
+    "original_audio_preserved": true,
+    "cache_directory": "work/cache/intro",
+    "cache_entries": 1,
+    "subtitle_bottom_margin_px": 56
+  },
+  "original": {
+    "bytes": 3185213440,
+    "sha256": "86fafc71f4ec9b520996db40b0b5e1e70c9b37e5d15f1a79aa8491113d89191e"
+  },
+  "baseline": {
+    "version": "Hilltop v1.2",
+    "bytes": 3576135680,
+    "sha256": "12a906c0eb77af89bf64729a6d1241a1f9481973d1d85744a0d54e364de095c2"
+  },
+  "paths": {
+    "sources": "sources",
+    "catalog": "sources/compiled/catalog.json",
+    "resources_manifest": "resources/manifest.json",
+    "text_catalog": "reference/text-catalog.json",
+    "font_tables": "reference/fonts",
+    "reports": "reports",
+    "work": "work",
+    "build": ".",
+    "output_iso": "boku2-ru-1.0.iso",
+    "video_subtitles": "sources/video/m14.json"
+  },
+  "upstream": {
+    "repository": "https://github.com/HilltopWorks/BokuNoNatsuyasumi2",
+    "commit": "b1b48080170dceed7399ec290808e0a866da4992"
+  },
+  "catalog_coverage": {
+    "translated_unique": 5328,
+    "live_translated_positions": 17097,
+    "alias_entries": 22,
+    "separately_compiled_entries": 6,
+    "language_neutral_entries": 18,
+    "untranslated_player_entries": 0
+  },
+  "diary": {
+    "source": "sources/diary.json",
+    "translated_pages": 119,
+    "blank_templates": 1,
+    "telescope_copies": 2,
+    "changed_resources": 125,
+    "native_prompt_translated": true
+  },
+  "diary_model": {
+    "source": "sources/diary-cover.json",
+    "changed_resources": 1,
+    "cover_labels": 6,
+    "telescope_labels": 22,
+    "margin_labels": 6
+  },
+  "insect_book": {
+    "source": "sources/encyclopedia-insects.json",
+    "translated_pages": 101,
+    "illustrations_preserved": true
+  },
+  "battle_subtitles": {
+    "source": "sources/sumo.json",
+    "translated_cues": 66,
+    "fixed_crc_slots": true
+  },
+  "keyboard": {
+    "source": "sources/keyboard.json",
+    "russian": true,
+    "latin": false,
+    "maximum_name_length": 8,
+    "old_latin_name_codes_preserved": true,
+    "diary_name_cyrillic": true,
+    "diary_cyrillic_glyphs": 66,
+    "save_load_name_cyrillic": true,
+    "saved_name_atlases": 3,
+    "emulator_tested": true,
+    "tabs": 0,
+    "input_message": 9,
+    "name_baseline_px": 13,
+    "name_entry_matches_save_load": true
+  },
+  "native_ui": {
+    "source": "sources/native-ui.json",
+    "translated_labels": 2,
+    "menus": [
+      "bicycle"
+    ],
+    "instructions_and_pointers_preserved": true
+  },
+  "other_video": {
+    "source": "sources/video/remaining.json",
+    "translated_unique_cues": 14,
+    "inserted_cues": 27,
+    "localized_movies": [
+      "movie/m06.pss",
+      "movie/m21.pss",
+      "movie/m15.pss",
+      "movie/m22.pss"
+    ],
+    "restored_japanese": [
+      "movie/m02.pss"
+    ],
+    "cache_directory": "work/cache/video",
+    "cache_entries": 4,
+    "original_japanese_audio_preserved": true,
+    "subtitle_bottom_margin_px": {
+      "240": 28,
+      "480": 56
+    }
+  },
+  "fishing": {
+    "message_source": "sources/compiled/catalog.json",
+    "runtime_resource": "fish/img/fish_on_mem.bin",
+    "synchronized_tables": 3,
+    "stat_label_positions_adjusted": true,
+    "emulator_tested": false,
+    "description_font": "menu",
+    "descriptions_reencoded": 33,
+    "description_font_emulator_tested": false
+  },
+  "font_spacing": {
+    "cyrillic_font_px": 20,
+    "accented_capitals_px": 19,
+    "coverage_exponent": 0.65,
+    "menu_advance_px": 10,
+    "new_glyph_max_width_px": 9,
+    "narrow_glyphs_centered": true,
+    "emulator_tested": true,
+    "shared_menu_glyphs_redrawn": 32,
+    "ligatures_preserved": true
+  },
+  "fortunes": {
+    "source": "sources/fortunes.json",
+    "unique_cards": 4,
+    "card_copies": 8,
+    "maps": [
+      "map/m_d09000.bin",
+      "map/m_d09100.bin"
+    ],
+    "japanese_preserved": true,
+    "status": "partially-tested-on-earlier-build",
+    "included_in_current_iso": true,
+    "emulator_tested": false,
+    "all_variants_emulator_tested": false
+  },
+  "translation_basis": {
+    "language": "English",
+    "project": "Hilltop Works Boku no Natsuyasumi 2 v1.2",
+    "repository": "https://github.com/HilltopWorks/BokuNoNatsuyasumi2",
+    "publication": "https://www.patreon.com/hilltopworks/posts/boku-no-2-patch-92070798"
+  },
+  "translation_audit": {
+    "additional_blocks": 12,
+    "additional_occurrences": 192,
+    "affected_maps": 34,
+    "registered_in": "sources/additional-text.json",
+    "translated": true,
+    "full_graphics_inventory_complete": false
+  },
+  "additional_text": {
+    "source": "sources/additional-text.json",
+    "translation": "sources/dialogue/broadcasts.tsv",
+    "blocks": 12,
+    "occurrences": 192,
+    "maps": 34,
+    "source_hashes_checked": true,
+    "emulator_tested": false
+  },
+  "optional_ui": {
+    "source": "sources/remaining-ui.json",
+    "weekday_resource": "hiyou.tm2",
+    "weekday_labels": 7,
+    "hdd_resource": "system/title.tms",
+    "hdd_texture_offset": "0x187300",
+    "hdd_labels": 1,
+    "included_in_current_iso": true,
+    "usage_confirmed": false,
+    "emulator_tested": false
+  },
+  "hardware_compatibility": {
+    "tested": false,
+    "environment": "PS2 / HDD / Neutrino",
+    "scope": "Day-1 TV room regression on an earlier build only",
+    "full_playthrough": false
+  },
+  "compact_resources": {
+    "format": 2,
+    "files": 633,
+    "package_bytes": 248060812,
+    "english_credit_clips": 3,
+    "xdelta_required": false
+  }
+}

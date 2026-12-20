@@ -1,0 +1,29 @@
+{
+  "format": 3,
+  "diary_font": "segoepr.ttf",
+  "diary_font_size": 17,
+  "cell_width": 18,
+  "cell_height": 18,
+  "columns": 10,
+  "rows": 9,
+  "maximum_name_length": 8,
+  "pages": [
+    {
+      "name": "Латиница (сохранения)",
+      "native_message": 8,
+      "message_id": "31f52b58dd419ffd",
+      "label_id": "8a1cf5987d331f3b",
+      "native_base": 21,
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 -.,!?'\":;()+/&%*=<>_#"
+    },
+    {
+      "name": "Русский",
+      "native_message": 9,
+      "message_id": "55e2bbef30a8013c",
+      "label_id": "03d00381b3f7d96c",
+      "native_base": 111,
+      "characters": "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя0123456789 -.!?'()+:"
+    }
+  ],
+  "input_message": 9
+}

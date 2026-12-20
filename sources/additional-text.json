@@ -1,0 +1,930 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "id": "98972ec7158ed3e7",
+      "ja": "",
+      "en": "Announcer:\n\"We have Asozan South High of\nKumamoto versus Senboku High\nof Miyagi facing off.{WAIT=0x15a}Senboku's ace Hoshigaki has had a\nrough showing against Asozan's\ngrueling pitches in the top of\nthe second inning.{WAIT=0x188}Next up is number 7, Raito Tanegashi.\nThere's currently no outs with the\nscore 1–0. If their ace can't pull\nthrough, they'll be in a real pinch!{WAIT=0x17e}This is live from Koushien Stadium\nfor the All Japan Summer Baseball\nTournament.\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11000.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11001.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11003.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11004.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11200.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11202.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11203.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11205.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11206.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11207.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36000.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36100.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13000.po",
+          "comment": "Table:0-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13001.po",
+          "comment": "Table:0-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13100.po",
+          "comment": "Table:0-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13101.po",
+          "comment": "Table:0-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13200.po",
+          "comment": "Table:0-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13201.po",
+          "comment": "Table:0-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "e7fa8ae71e8ea73085f7b410cb5789c5e4ee0354d03afe3809eb29eec02f5b7a"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "bd24849023a05d57",
+      "ja": "",
+      "en": "Announcer:\n\"After the second inning, Asozan South\nmanaged to respond to Senboku High's\nace pitcher Hoshigaki's mixup pitches.{WAIT=0x1d0}They scored big and cinched a clear\nvictory 7 to 2. We will be live again\ntomorrow at Koushien Stadium for the\nAll Japan Summer Baseball Tournament.\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11000.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11001.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11003.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11004.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11200.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11202.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11203.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11205.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11206.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11207.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36200.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13000.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13001.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13100.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13101.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13200.po",
+          "comment": "Table:1-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13201.po",
+          "comment": "Table:1-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "2ee1512e9b1044b262fde4307cda104f2fcc9405d2d71aaf5622741bd430f1f6"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "b59b5370ae43587f",
+      "ja": "",
+      "en": "Reporter:\n\"People around the globe are gathering\nonce again for the ceremony at the\nHiroshima Peace Memorial.{WAIT=0x18a}30 years ago, an atomic bomb was\ndetonated over the city of Hiroshima,\nresulting in the immediate loss of\nabout 80,000 precious lives.{WAIT=0x1fc}By the end of that year, it's\nbelieved that the death toll\nrose to 120,000.\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11000.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11001.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11003.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11004.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11200.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11202.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11203.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11205.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11206.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11207.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36000.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36100.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13000.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13001.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13100.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13101.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13200.po",
+          "comment": "Table:2-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13201.po",
+          "comment": "Table:2-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "96de0c98f3ab7a441804f478b171f4d6c871205208fe2bfd1186443ac5dae309"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "ff38cb238a9ea4ea",
+      "ja": "",
+      "en": "Reporter:\n\"A peace and remembrance ceremony\nis being held today in Nagasaki.{WAIT=0x110}Thirty years ago today, the city\nbecame the center for one of the\natomic blasts.{WAIT=0xba}The location of the blast, the\ndistrict of Urakami, is a\nhistorically significant location\nfor the Catholic faith.\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11000.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11001.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11003.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11004.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11200.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11202.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11203.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11205.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11206.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11207.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36000.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36100.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13000.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13001.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13100.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13101.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13200.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13201.po",
+          "comment": "Table:3-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "686678d1ca5f706265f3921767c7b761bf07dfc6f3fea7f85b5b31e64f184469"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "f9994dec72b4bc8a",
+      "ja": "",
+      "en": "Reporter:\n\"With the flow of time bringing\npeace after those terrible events\n30 years ago,{WAIT=0xce}it may be valuable for us to\nseriously reflect on and appreciate\nthe peace we currently have.\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11000.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11001.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11003.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11004.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11200.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11202.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11203.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11205.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11206.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11207.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36000.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36100.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13000.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13001.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13100.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13101.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13200.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13201.po",
+          "comment": "Table:4-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "68fbfdd3f81bc6e286601f827843dc181cf29440505839dc08a97e3db98f25d9",
+        "7ae7444428192e9cf71ebae9fe3361402421fc2efa2938e61db87038992787ab"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "582b1e3fe29f13d5",
+      "ja": "",
+      "en": "Reporter:\n\"Our next story, the unsolved\nrobbery of gold ingots in transit\nin Yokosuka seven years ago{WAIT=0x1f4}will reach the statute of limitations\non the twenty–ninth of this month\nwith no arrests thus far.\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11000.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11001.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11003.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11004.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11200.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11202.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11203.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11205.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11206.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11207.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36200.po",
+          "comment": "Table:3-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13000.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13001.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13100.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13101.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13200.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13201.po",
+          "comment": "Table:5-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "f776b6dee650648eb48374adac57105fc85b4a9b0c57121367a91ac094cbf689"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "a178082c45f0b94e",
+      "ja": "",
+      "en": "Reporter:\n\"Next on the news, the suspect\nbehind the Yokosuka Bank robbery\nwas arrested yesterday evening.{WAIT=0x16a}Seven years ago, the suspect\nattacked a bank vehicle with a\nflare gun, making off with\n50,000,000 yen worth of gold bars.{WAIT=0x292}For crimes of robbery without\ninjury or death, the statute of\nlimitations is set at seven years,\nwhich happens to be today, the 29th.\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11000.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11001.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11003.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11004.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11200.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11202.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11203.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11205.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11206.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11207.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36000.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36100.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36200.po",
+          "comment": "Table:4-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13000.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13001.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13100.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13101.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13200.po",
+          "comment": "Table:6-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13201.po",
+          "comment": "Table:6-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "504de7a92485d2c00e27dbd9bc3b20fd25d77ae1bca875fff41bacb62a42ee5f"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "c39681176699dec9",
+      "ja": "",
+      "en": "Robot Pilot:\n\"F–Father, this robot\nis incredible!\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11000.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11001.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11003.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11004.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11200.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11202.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11203.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11205.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11206.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11207.po",
+          "comment": "Table:8-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36200.po",
+          "comment": "Table:5-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13000.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13001.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13100.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13101.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13200.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13201.po",
+          "comment": "Table:7-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "3584bc32eee5f942eb047c12429497731faa9137f5f082281e5144902a88f791"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "1d9706c22e5cc0f7",
+      "ja": "",
+      "en": "Announcer:\n\"And he's down! That's gotta hurt!\nDeath Ray Machine's already got\nhim in the camel clutch, folks!\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11000.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11001.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11003.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11004.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11200.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11202.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11203.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11205.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11206.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11207.po",
+          "comment": "Table:10-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a36200.po",
+          "comment": "Table:7-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13000.po",
+          "comment": "Table:9-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13001.po",
+          "comment": "Table:9-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13100.po",
+          "comment": "Table:9-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13101.po",
+          "comment": "Table:9-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13200.po",
+          "comment": "Table:9-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_c13201.po",
+          "comment": "Table:9-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "4a73d488766522628020faf9bae931127ff5932ae41411952e1ac28058678b80"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "f6e4588353741e59",
+      "ja": "",
+      "en": "Simon:\n\"Mmmm, Pasta.\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a11100.po",
+          "comment": "Table:9-Line:4"
+        },
+        {
+          "file": "additional/MAP/en/m_a11103.po",
+          "comment": "Table:9-Line:4"
+        }
+      ],
+      "expected_source_sha256": [
+        "cd4fa344bb25af402cee082d3e3b4a7dbf6f2313f4b03790edec23c38fb356d0"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "1fa77b62ef613ccb",
+      "ja": "",
+      "en": "*BONG*\nQuiz Show Host:\n\"So sorry, that's incorrect.\"{WAIT=0xe6}Contestant:\n\"Oh well. Can I go home now?\"",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_a27000.po",
+          "comment": "Table:2-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27001.po",
+          "comment": "Table:2-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27002.po",
+          "comment": "Table:2-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27003.po",
+          "comment": "Table:2-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27100.po",
+          "comment": "Table:2-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27101.po",
+          "comment": "Table:2-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27102.po",
+          "comment": "Table:2-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27103.po",
+          "comment": "Table:2-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27200.po",
+          "comment": "Table:6-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27201.po",
+          "comment": "Table:7-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27202.po",
+          "comment": "Table:7-Line:6"
+        },
+        {
+          "file": "additional/MAP/en/m_a27203.po",
+          "comment": "Table:6-Line:6"
+        }
+      ],
+      "expected_source_sha256": [
+        "3b2ffdf7b79adff3c7d319d7b63bc41160a3974f537d5b5101b26b2cb08af497"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    },
+    {
+      "id": "498b0ee7c5e48b0a",
+      "ja": "",
+      "en": "Lost in smells of water, I\n              Found myself on the wayside{WAIT=0x27a}              As if led by rainfall\n              People walk along the tide{WAIT=0x276}              A day of rain sets over our town\n              But there's a rising wind comin' round{WAIT=0x3bc}              In all the flow\n              People come and go{WAIT=0x13c}              I'm just watching the waves\n              I'm just watching the waves",
+      "ru": "",
+      "status": "todo",
+      "occurrences": [
+        {
+          "file": "additional/MAP/en/m_b43200.po",
+          "comment": "Table:0-Line:68"
+        }
+      ],
+      "expected_source_sha256": [
+        "4176bf7e06741873e8ce3315f68a5c1e1d9a4d0ebca1813edbdf8ce8f6fa7088"
+      ],
+      "provenance": "Hilltop-added subtitle; original Japanese text slot is empty"
+    }
+  ]
+}

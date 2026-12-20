@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "maps": ["map/m_d09000.bin", "map/m_d09100.bin"],
+  "component": 6,
+  "erase_rect": [3, 55, 125, 125],
+  "text_rect": [8, 61, 120, 119],
+  "font": "timesbd.ttf",
+  "font_size": 22,
+  "preserve_japanese": true,
+  "cards": [
+    {
+      "id": "great",
+      "offset": "0x8b9a0",
+      "ja": "大吉!!",
+      "en": "Great Fortune!!",
+      "ru": "Большая\nудача!!",
+      "expected_pixel_sha256": "2e15a25e9d008d1225ff2c1ec7a3532c7e5dcbb809cbf5d8a793927324a754cf"
+    },
+    {
+      "id": "good",
+      "offset": "0x8da20",
+      "ja": "中吉!",
+      "en": "Good Fortune!",
+      "ru": "Удача!",
+      "expected_pixel_sha256": "5dd3bc7e17a66313e601a4e855517cc2b27cba9de47a2dd94bdfe73390bf9941"
+    },
+    {
+      "id": "mild",
+      "offset": "0x8faa0",
+      "ja": "小吉…",
+      "en": "Mild Fortune...",
+      "ru": "Малая\nудача…",
+      "expected_pixel_sha256": "6ffbe14ae880b312f6cc52fb30efb417b74db1eed6838a1202ad61f93805a35b"
+    },
+    {
+      "id": "cursed",
+      "offset": "0x91b20",
+      "ja": "大凶!!",
+      "en": "Cursed Fortune!!",
+      "ru": "Большая\nнеудача!!",
+      "expected_pixel_sha256": "3283e28d96ca8e41d35d315eccd0f83df532752c2a2e256fee90be437e4d7cff"
+    }
+  ]
+}

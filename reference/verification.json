@@ -1,0 +1,66 @@
+{
+  "version": "ru-1.0",
+  "artifact": {
+    "path": "boku2-ru-1.0.iso",
+    "bytes": 3925168128,
+    "sha256": "0c38089e5f9dbd4af6f28cf3dcb4c4d70665556c19f04e6e50f7a25aad2acdf8"
+  },
+  "original": {
+    "bytes": 3185213440,
+    "sha256": "86fafc71f4ec9b520996db40b0b5e1e70c9b37e5d15f1a79aa8491113d89191e"
+  },
+  "iso_checks": {
+    "translated_positions": 17097,
+    "text_resources": 626,
+    "maps_with_messages": 740,
+    "tables": 5172,
+    "misaligned_tables": 0,
+    "tests_passed_at_build": 133,
+    "font_atlas_and_widths_verified": true,
+    "unchanged_img_members_verified": 1612,
+    "max_table_bytes": 14964,
+    "max_map_line_width_px": 456,
+    "japanese_audio_preserved": true,
+    "media_resources_verified": 44,
+    "decoded_frames_verified": 25892,
+    "keyboard_grids_verified": 1,
+    "keyboard_instructions_verified": 17,
+    "ending_minimum_decode_margin_ms": {
+      "M15": 31.418,
+      "M22": 35.183
+    },
+    "identical_name_cells_across_three_atlases": 180,
+    "class_and_decorative_cells_preserved": true,
+    "class_selector_glyphs_verified": 18,
+    "class_selector_height_px": 15
+  },
+  "runtime_checks": {
+    "tested": true,
+    "emulator_tested": true,
+    "hardware_tested": false,
+    "full_playthrough": false,
+    "scope": "Player confirmed game operation, name entry and visible movie subtitles. No full playthrough."
+  },
+  "limitations": {
+    "full_playthrough": false,
+    "graphics_inventory_complete": false
+  },
+  "repository_checks": {
+    "date": "2026-12-20",
+    "tests_passed": 133,
+    "subtitle_render_checks": {
+      "cues": 47,
+      "minimum_bottom_clearance_px": {
+        "480": 53,
+        "240": 26
+      },
+      "crt_tested": false
+    },
+    "japanese_speaker_checks": 4429,
+    "original_iso_audit": true,
+    "distribution_verified": true,
+    "movie_cache_hits": 5,
+    "baseline_package_files": 6,
+    "baseline_package_bytes": 248060812
+  }
+}
