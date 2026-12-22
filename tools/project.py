@@ -91,6 +91,9 @@ def main():
                                              xdelta_required=False):
         raise ValueError('Update compact resource metadata in project.json')
     from keyboard import load_source as load_keyboard, source_translations
+    from card_title import name_pairs
+    if len(name_pairs()) != project['saveload']['icon_sys_name_cells']:
+        raise ValueError('Memory card name cell count differs from project.json')
     keyboard = load_keyboard()
     settings = project['keyboard']
     if (settings['latin'] or not settings['russian'] or settings['tabs'] != 0

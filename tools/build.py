@@ -22,6 +22,7 @@ from localize import apply_translations
 from intro_video import compile_intro
 from pss import audio_digest
 from saveload import compile_saveload
+from card_title import patch_titles, verify_titles
 from remaining_ui import compile_remaining_ui
 from diary_graphics import compile_diary
 from diary_cover import compile_diary_cover
@@ -168,7 +169,7 @@ def compile_candidate(original_path, OUTPUT, candidate, handles, manifest):
     img_changes.update(keyboard_changes)
     crc, sumo_report = compile_sumo(crc, alphabets['menu'])
     save_data, save_report = compile_saveload(img_changes.get('system/saveload.bin', read_img('system/saveload.bin')), alphabets['menu'])
-    img_changes['system/saveload.bin'] = save_data
+    img_changes['system/saveload.bin'] = patch_titles(save_data)
     save_previews(ui_previews)
     executable, native_ui_report = compile_native_ui(resources.read('scps_150.26'), alphabets['menu'])
     executable = patch_name_input(compile_fishing_layout(executable))
@@ -250,7 +251,8 @@ def compile_candidate(original_path, OUTPUT, candidate, handles, manifest):
     # Read back from the built disc; validate actual locations, pointers and text bytes.
     output = Disc(candidate)
     handles.callback(output.file.close)
-    if output.read('scps_150.26') != executable:
+    built_elf = output.read('scps_150.26')
+    if built_elf != executable:
         raise ValueError('Native menu executable read-back mismatch')
     if output.read('boku2.crc') != crc:
         raise ValueError('Font widths and battle subtitles read-back mismatch')
@@ -264,6 +266,13 @@ def compile_candidate(original_path, OUTPUT, candidate, handles, manifest):
         actual_bytes = output.read_at(new_img_lba + entry['offset'], entry['size'])
         if actual_bytes != expected_bytes:
             raise ValueError('Graphic resource read-back mismatch: ' + name)
+    card = new_entries['system/memcard.bin']
+    if output.read_at(new_img_lba + card['offset'], card['size']) != read_native_img('system/memcard.bin'):
+        raise ValueError('Memory card icon or PS2D resource changed')
+    saved = new_entries['system/saveload.bin']
+    save_report['icon_sys'] = verify_titles(
+        japanese.read('scps_150.26'), built_elf,
+        output.read_at(new_img_lba + saved['offset'], saved['size']))
     verified = {}
     for target, table, line, data in expected:
         if target not in verified:

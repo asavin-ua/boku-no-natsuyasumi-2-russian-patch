@@ -1,6 +1,6 @@
 {
   "name": "boku-no-natsuyasumi-2-russian-patch",
-  "version": "ru-1.0",
+  "version": "ru-1.1",
   "status": "text-beta",
   "platform": "PS2",
   "serial": "SCPS-15026",
@@ -20,7 +20,7 @@
     "graphics_inventory_complete": false,
     "runtime_tested": true,
     "emulator_tested": true,
-    "emulator_test_scope": "Player confirmed game operation, name entry and visible movie subtitles. No full playthrough.",
+    "emulator_test_scope": "Player confirmed saving and loading in PCSX2. The load screen and PS2 Browser details showed the full eight-character name Ёжикё-9!. Cold boot and overwrite were not confirmed.",
     "full_playthrough_confirmed": false,
     "hardware_tested": false,
     "hardware_test_scope": "Day-1 TV room regression tested on an earlier build only.",
@@ -35,6 +35,8 @@
     "translated_messages": 29,
     "translated_labels": 5,
     "max_header_chars": 6,
+    "icon_sys_encoding": "shift_jis",
+    "icon_sys_name_cells": 86,
     "separate_from_catalog": true
   },
   "text_rules": {
@@ -88,7 +90,7 @@
     "reports": "reports",
     "work": "work",
     "build": ".",
-    "output_iso": "boku2-ru-1.0.iso",
+    "output_iso": "boku2-ru-1.1.iso",
     "video_subtitles": "sources/video/m14.json"
   },
   "upstream": {
@@ -190,7 +192,7 @@
     "menu_advance_px": 10,
     "new_glyph_max_width_px": 9,
     "narrow_glyphs_centered": true,
-    "emulator_tested": true,
+    "emulator_tested": false,
     "shared_menu_glyphs_redrawn": 32,
     "ligatures_preserved": true
   },

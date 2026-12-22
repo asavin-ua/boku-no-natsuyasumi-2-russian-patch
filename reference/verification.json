@@ -1,9 +1,9 @@
 {
-  "version": "ru-1.0",
+  "version": "ru-1.1",
   "artifact": {
-    "path": "boku2-ru-1.0.iso",
+    "path": "boku2-ru-1.1.iso",
     "bytes": 3925168128,
-    "sha256": "0c38089e5f9dbd4af6f28cf3dcb4c4d70665556c19f04e6e50f7a25aad2acdf8"
+    "sha256": "a5f0b635e2aaf68e5fb1692562468d8cd3a7d41729016b112544198ccac05137"
   },
   "original": {
     "bytes": 3185213440,
@@ -15,7 +15,7 @@
     "maps_with_messages": 740,
     "tables": 5172,
     "misaligned_tables": 0,
-    "tests_passed_at_build": 133,
+    "tests_passed_at_build": 138,
     "font_atlas_and_widths_verified": true,
     "unchanged_img_members_verified": 1612,
     "max_table_bytes": 14964,
@@ -32,22 +32,35 @@
     "identical_name_cells_across_three_atlases": 180,
     "class_and_decorative_cells_preserved": true,
     "class_selector_glyphs_verified": 18,
-    "class_selector_height_px": 15
+    "class_selector_height_px": 15,
+    "icon_sys": {
+      "shift_jis_cells": 86,
+      "title_bytes": 50,
+      "nl_offset": 18,
+      "save_blocks": 43,
+      "save_bytes": 47000,
+      "checksum_code_verified": true
+    },
+    "changed_bytes_from_ru_1_0": 160
   },
   "runtime_checks": {
     "tested": true,
     "emulator_tested": true,
     "hardware_tested": false,
     "full_playthrough": false,
-    "scope": "Player confirmed game operation, name entry and visible movie subtitles. No full playthrough."
+    "scope": "Player confirmed saving and loading in PCSX2. The load screen and PS2 Browser details showed the full eight-character name Ёжикё-9!. Cold boot and overwrite were not confirmed.",
+    "save_load_verified": true,
+    "bios_name_verified": true,
+    "icon_sys_title_bytes_matched": 68,
+    "save_checksum_verified": true
   },
   "limitations": {
     "full_playthrough": false,
     "graphics_inventory_complete": false
   },
   "repository_checks": {
-    "date": "2026-12-20",
-    "tests_passed": 133,
+    "date": "2026-12-22",
+    "tests_passed": 138,
     "subtitle_render_checks": {
       "cues": 47,
       "minimum_bottom_clearance_px": {
